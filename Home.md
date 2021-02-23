@@ -1,1 +1,2 @@
-Welcome to the iotedge-eflow wiki!
+
+* [PowerShell Diagnostics](https://github.com/Azure/iotedge-eflow/wiki/PowerShell-for-Diagnostics)
