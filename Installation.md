@@ -9,7 +9,7 @@
 
 
 #### How I can install EFLOW in a Windows host?
-Follow the steps in [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-on-window) to set up a device with IoT Edge for Linux on Windows.
+Follow the steps in [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-windows-on-windows) to set up a device with IoT Edge for Linux on Windows.
 <br><br>
 
 #### Do I need to use the Windows Insider's Program version of Windows Admin Center?
