@@ -1,0 +1,54 @@
+## Table of Contents
+1. [How I can install EFLOW in a Windows host?](#how-i-can-install-eflow-in-a-windows-host)
+2. [Do I need to use the Windows Insider's Program version of Windows Admin Center (WAC)?](#do-i-need-to-use-the-windows-insiders-program-version-of-windows-admin-center)
+3. [Issue: EFLOW WAC Deployment wizard disappeared](#issue-eflow-wac-deployment-wizard-disappeared)
+4. [Issue: Deployment failed because of errors with the EFLOW VM creation](#issue-deployment-failed-because-of-errors-with-the-eflow-vm-creation)
+5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
+6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
+<br>
+
+
+#### How I can install EFLOW in a Windows host?
+Follow the steps in [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-on-window) to set up a device with IoT Edge for Linux on Windows.
+<br><br>
+
+#### Do I need to use the Windows Insider's Program version of Windows Admin Center?
+
+No, the latest version of WAC v2103 has support for Azure IoT Edge for Linux on Windows. You can download the latest version using the [Try Windows Admin Center](https://www.microsoft.com/evalcenter/evaluate-windows-admin-center) page.
+<br/><br>
+
+#### Issue: EFLOW WAC Deployment wizard disappeared
+
+If the wizard disappears, there's no way to bring it up again. The solution is to start the deployment process again. Before resintallling,  we need to begin by removing EFLOW from the target device by following this step: 
+1. Open Settings on Windows 10
+2. Select Add or Remove Programs
+3. Select Azure IoT Edge app
+4. Select _Uninstall_
+
+ Once Azure IoT Edge app is correctly removed from the target device, we can start the deployment process again.
+<br><br>
+
+#### Issue: Deployment failed because of errors with the EFLOW VM creation
+
+ This error could be related to multiple things. It's generally attributed to turn off  virtualization or having some issues with virtualization settings inside UEFI/BIOS.
+ 
+ - If running Windows 10 on bare-metal: [Enable Hyper-V on Windows 10](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v ).
+ - If running Windows Server on bare-metal: [Install the Hyper-V role on Windows Server]( https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-the-hyper-v-role-on-windows-server).
+ - If running inside a VM: [Turn on Nested Virtualization](https://docs.microsoft.com/azure/iot-edge/nested-virtualization)
+
+If the problem persists, check that the virtualization is correctly configurated in the UEFI/BIOS settings. You can check if Intel Virtualization is enabled without going to BIOS in Windows 10 using the following [guide](https://stackoverflow.com/questions/49005791/how-to-check-if-intel-virtualization-is-enabled-without-going-to-bios-in-windows).
+
+Another potential cause of the problem is the lack of storage needed for the VM to be installed.  If you're using the default EFLOW disk size (8 GB), check you have the available 10 GB needed in your targeted drive. If not, free up some space and try again, or use another drive.
+
+Also, check the minimum requirements. It's important to allocate the necessary memory (check [Architecture & Requirements](./Architecture-&-Requirements)). However, it's important not to allocate all the host memory to the VM.
+<br><br>	
+
+#### Issue: Error when checking EFLOW Pre-requisites on a target device
+
+Generally, this problem is caused by a lack of connection to the Windows host. To verify connectivity, start by trying to establish a connection to the Windows target device using WAC. If a connection can't be established, then try to troubleshoot the target device connectivity. 	  
+<br>
+ 
+#### Issue: Old version of Edge browser doesn't work with EFLOW solution for WAC
+
+The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Google Chrome, and Microsoft Edge Insider are tested and supported on Windows 10 for WAC. For more information, check out [WAC Docs](https://docs.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview).
+<br><br>
