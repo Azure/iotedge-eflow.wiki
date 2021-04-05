@@ -32,7 +32,7 @@ To configure a port rule in the EFLOW VM's firewall, follow the steps:
   
 Generally, these network problems are related to the firewall's configuration.  
 - First, we need to start by checking the EFLOW VM's firewall (implemented using [Iptables](https://linux.die.net/man/8/iptables)) is allowing multicast traffic by creating an SSH connection (`SshEflowVm`) to the VM and using the command `sudo iptables -L`. 
-- If needed, add the necessary rules in the firewall and check again. After changing firewall rules, ensure you save them persistently across reboots ([persist iptables](https://www.thomas-krenn.com/en/wiki/Saving_Iptables_Firewall_Rules_Permanentl)). 
+- If needed, add the necessary rules in the firewall and check again. After changing firewall rules, ensure you save them persistently across reboots ([persist iptables](https://www.cyberciti.biz/faq/how-to-save-iptables-firewall-rules-permanently-on-linux)). 
  - If the problem persists, you can disable the iptables using the command `sudo systemctl stop iptables`. 
 
 **IMPORTANT:** Once finished, make sure the system is rebooted or  use the command `sudo systemctl stop iptables` to turn on the firewall again.
