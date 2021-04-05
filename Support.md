@@ -1,0 +1,63 @@
+## Table of Contents
+1. [What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?](#what-kind-of-support-does-microsoft-provide-for-azure-iot-edge-for-linux-on-windows-eflow)
+2. [How can I apply updates to EFLOW?](#how-can-i-apply-updates-to-eflow)
+3. [Can I use IoT Hub Device Update with EFLOW?](#can-i-use-iot-hub-device-update-with-eflow)
+4. [Can updates be downloaded and installed manually?](#can-updates-be-downloaded-and-installed-manually)
+5. [Can I report bugs?](#can-i-report-bugs)
+6. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
+7. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
+8. [Issue: Update failed to install](#issue-update-failed-to-install)
+<br/>
+
+#### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
+
+Review our support in the [EFLOW Support](https://docs.microsoft.com/azure/iot-edge/iot-edge-for-linux-on-windows#support) section.
+<br><br>
+
+#### How can I apply updates to EFLOW?
+
+ELFOW updates are released and installed automatically using Microsoft Update.  To receive EFLOW updates, the Windows host should be configured to receive updates for other Microsoft products. To turn on this option, use these steps:
+ 1) Open Settings on Windows 10
+ 2) Select Updates & Security
+ 3) Select Windows Update
+ 4) Select Advanced options
+ 5) Turn on the _Receive updates for other Microsoft products when you update Windows_.	 
+<br/><br/>
+
+#### Can I use IoT Hub Device Update with EFLOW?
+No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM.
+<br/><br/>
+
+#### Can updates be downloaded and installed manually?
+Yes, updates can be downloaded using [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=Azure%20IoT%20Edge).
+<br/><br/>
+
+
+#### Can I report bugs?
+
+Yes, you can report bugs using our [EFLOW GitHub Issues](https://github.com/Azure/iotedge-eflow/issues) page. Ensure to follow our guidelines of [Microsoft Open Source Code of Conduct.](https://opensource.microsoft.com/codeofconduct/) and use our [EFLOW Issue Templates](https://github.com/Azure/iotedge-eflow/tree/main/.github/ISSUE_TEMPLATE).
+<br><br>
+
+
+#### How can I debug issues with EFLOW?
+
+Start by checking that all the minimum requirements are being met. Also, review our [EFLOW Installation & Configuration](https://github.com/Azure/iotedge-eflow/wiki) guide. In case you want advanced debugging and troubleshooting, it's possible to establish an SSH connection to the EFLOW VM and access the VM logs.
+<br><br>
+
+#### How can I check the EFLOW version?
+1. Open Settings on Windows 10
+2. Select _Add or Remove Programs_
+3. Select _Azure IoT Edge_ app
+4. Check the version number
+<br><br>
+
+#### Issue: Update failed to install
+Start by checking the reason for the update failure by following these steps:
+ 1) Open Settings on Windows 10
+ 2) Select Updates & Security
+ 3) Select Windows Update
+ 4) Check for "Status" of _Azure IoT Edge for Linux on Windows Update_
+
+If the update failed because of a _"Download error"_, ensure you have sufficient free space on your disk (~300 Mb) and you aren't experiencing connectivity problems. 
+
+If the update failed because of an _"Installation error"_, ensure you have access to the EFLOW VM (check the VM has IP assigned and you can establish an SSH connection) and retry.
