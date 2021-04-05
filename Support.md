@@ -25,7 +25,7 @@ ELFOW updates are released and installed automatically using Microsoft Update.  
 <br/><br/>
 
 #### Can I use IoT Hub Device Update with EFLOW?
-No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM.
+No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM. The A/B update is also triggered by the Windows update, so no extra steps are needed for installing this update. 
 <br/><br/>
 
 #### Can updates be downloaded and installed manually?
