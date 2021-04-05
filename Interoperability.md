@@ -24,7 +24,7 @@ Check our [serial passthrough sample](https://github.com/Azure/iotedge-eflow/tre
 
 #### Issue: Interoperability WinIoT samples with EFLOW - Instructions are for either WSL2 or Ubuntu VM
 
-Although the documentation states that the samples are for WSL2 or Ubuntu, the details should be similar for using these samples in EFLOW. We plan to move and adapt these samples from [WinIotSamples](https://aka.ms/winiotsamples) to [Azure EFLOW](https://aka.ms/iotedge-eflow) soon.  
+Although the documentation states that the samples are for WSL2 or Ubuntu, the details should be similar for using these samples in EFLOW. We plan to move and adapt these samples from [WinIotSamples](https://aka.ms/winiotsamples) to [Azure EFLOW](https://github.com/Azure/iotedge-eflow) soon.  
 <br>
 
 #### Issue: The IoT Edge modules couldn’t be installed
