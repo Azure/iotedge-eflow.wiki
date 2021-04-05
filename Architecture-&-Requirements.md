@@ -1,0 +1,50 @@
+## Table of Contents
+1. [What are the core components of  Azure IoT Edge for Linux on Windows (EFLOW)?](#what-are-the-core-components-of-azure-iot-edge-for-linux-on-windows-eflow)
+2. [What are the minimum requirements for running EFLOW?](#what-are-the-minimum-requirements-for-running-eflow)
+3. [Can I run EFLOW inside a VM?](#can-i-run-eflow-inside-a-vm)
+4. [Can I run EFLOW inside Azure Stack HCI?](#can-i-run-eflow-inside-azure-stack-hci)
+5. [What is the Linux running inside the EFLOW VM?](#what-is-the-linux-running-inside-the-eflow-vm)
+6. [What is the recommended RAM memory needed?](#what-is-the-recommended-ram-memory-needed)
+7. [Issue: Reduce EFLOW memory footprint](#issue-reduce-eflow-memory-footprint)
+<br/>
+
+#### What are the core components of Azure IoT Edge for Linux on Windows (EFLOW)?
+
+Review the architecture in the [EFLOW Components](https://docs.microsoft.com/azure/iot-edge/iot-edge-for-linux-on-windows#components) section.
+<br><br>
+
+#### What are the minimum requirements for running EFLOW?
+
+Check the minimum requirements in the [EFLOW Prerequisites](https://docs.microsoft.com/azure/iot-edge/iot-edge-for-linux-on-windows#prerequisites) section.
+<br><br>
+
+#### Can I run EFLOW inside a VM?
+
+Yes, it's possible to deploy an EFLOW instance inside a VM using nested virtualization. Make sure you configure nested virtualization correctly. For more information, see the [Nested virtualization for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/nested-virtualization) guide.
+<br><br>
+
+#### Can I run EFLOW inside Azure Stack HCI?
+
+Yes, Azure Stack HCI is based on Windows Server, so it's supported. To install and provision a device using Azure Stack HCI, follow the [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-on-windows) guide.
+
+_There are some bugs reported and we are currently working to fix them in our next update. The reported problems are:_
+* _WAC installation isn't working correctly, so use the PowerShell option_
+* _The PowerShell `Deploy-Eflow` script fails somewhere during the first run, but succeeds the second time._*
+* _EFLOW command line cannot be reached via WAC_
+
+<br>
+
+#### What is the Linux running inside the EFLOW VM?
+
+The Linux virtual machine is based on Microsoft's first-party CBL-Mariner operating system. For more information, please visit [CBL-Mariner docs](https://github.com/microsoft/CBL-Mariner).
+<br><br>
+
+#### What is the recommended RAM memory needed?
+	  
+EFLOW VM  requires a minimum of 2 GB of free memory for the virtual machine to start.  If it has less than 2 GB free, then the VM will fail to start since the host can't allocate the requested memory to the VM. Furthermore, it's important to highlight that the amount of RAM that needs to be allocated to the VM is highly dependent on the workload that is being deployed o the VM.
+<br><br>
+
+#### Issue: Reduce EFLOW memory footprint
+
+Our Public Preview first version (1.0.0.0) and February Update (1.0.1.0) have 2 GB of memory as minimum memory requirements. We are planning to reduce memory requirements to 1 GB soon. 
+<br><br>
