@@ -46,5 +46,5 @@ EFLOW VM  requires a minimum of 2 GB of free memory for the virtual machine to s
 
 #### Issue: Reduce EFLOW memory footprint
 
-Our Public Preview first version (1.0.0.0) and February Update (1.0.1.0) have 2 GB of memory as minimum memory requirements. We are planning to reduce memory requirements to 1 GB soon. 
+Our Public Preview first version (1.0.0.0) and February Update (1.0.1.0) have 2 GB of memory as minimum memory requirements. Our newest update (version 1.0.2.0) has reduced the minimum free memroy requirement to 1 GB. 
 <br><br>
