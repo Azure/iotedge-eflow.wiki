@@ -4,6 +4,7 @@
 3. [How can I get information about the EFLOW VM's switch?](#how-can-i-know-the-eflow-vms-ip-address)
 4. [Issue: Can't configure static IP and MTU for EFLOW VM](#issue-cant-configure-static-ip-and-mtu-for-eflow-vm)
 5. [Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM](#issue-lost-ssh-connectivity-after-creating-an-ipvlan-inside-the-eflow-vm)
+6. [Issue: Unreachable wssdagent](#issue-unreachable-wssdagent)
 <br>
 
 #### How can I configure EFLOW VM's network?	  
@@ -39,4 +40,11 @@ To configure a static IP, follow these steps:
 This problem is related to the _ipvlan _configuration.  By default,  _ipvlan _does not assign unique MAC addresses to the created subinterfaces and uses the same MAC address of the EFLOW VM eht0 interface. For more information, check [MacVlan vs IpVlan docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhicu.be%2Fmacvlan-vs-ipvlan&data=04%7C01%7Cfcabrera%40microsoft.com%7C7828c0b412544a20778908d8dd1c6942%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637502461392353350%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=bul0%2FxIJfq%2FOxm1uzN%2F0cjufq4wCJ5OpeQhO9VBy3JU%3D&reserved=0).
 
 To solve this problem, use a _macvlan_ with a bridge connection. By using a  _macvaln_, all the newly created subinterfaces will have a new randomized MAC, preventing problems with Hyper-V configurations. 
+<br/><br>
+
+#### Issue: Unreachable wssdagent
+To solve this problem follow these steps:
+1. Run Services.msc as an Administrator
+2. Find the WSSD Agent Service, set the Startup Type to Automatic
+3. On the left, start the service, no reboot is requiredred.
 
