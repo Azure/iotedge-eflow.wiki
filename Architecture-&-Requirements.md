@@ -15,7 +15,7 @@ Review the architecture in the [EFLOW Components](https://docs.microsoft.com/azu
 
 #### What are the minimum requirements for running EFLOW?
 
-Check the minimum requirements in the [EFLOW Prerequisites](https://docs.microsoft.com/azure/iot-edge/iot-edge-for-linux-on-windows#prerequisites) section.
+Check the minimum requirements in the [EFLOW Prerequisites](https://docs.microsoft.com/en-us/azure/iot-edge/how-to-install-iot-edge-on-windows#prerequisites) section.
 <br><br>
 
 #### Can I run EFLOW inside a VM?
