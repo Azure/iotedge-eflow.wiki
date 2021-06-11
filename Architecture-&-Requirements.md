@@ -5,7 +5,6 @@
 4. [Can I run EFLOW inside Azure Stack HCI?](#can-i-run-eflow-inside-azure-stack-hci)
 5. [What is the Linux running inside the EFLOW VM?](#what-is-the-linux-running-inside-the-eflow-vm)
 6. [What is the recommended RAM memory needed?](#what-is-the-recommended-ram-memory-needed)
-7. [Issue: Reduce EFLOW memory footprint](#issue-reduce-eflow-memory-footprint)
 <br/>
 
 #### What are the core components of Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -42,9 +41,4 @@ The Linux virtual machine is based on Microsoft's first-party CBL-Mariner operat
 #### What is the recommended RAM memory needed?
 	  
 EFLOW VM  requires a minimum of 1 GB of free memory for the virtual machine to start.  If it has less than 1 GB free, then the VM will fail to start since the host can't allocate the requested memory to the VM. Furthermore, it's important to highlight that the amount of RAM that needs to be allocated to the VM is highly dependent on the workload that is being deployed o the VM.
-<br><br>
-
-#### Issue: Reduce EFLOW memory footprint
-
-Our Public Preview first version (1.0.0.0) and February Update (1.0.1.0) have 2 GB of memory as minimum memory requirements. Our newest update (version 1.0.2.0) has reduced the minimum free memroy requirement to 1 GB. 
 <br><br>
