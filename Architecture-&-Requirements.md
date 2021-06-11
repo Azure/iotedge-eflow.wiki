@@ -41,7 +41,7 @@ The Linux virtual machine is based on Microsoft's first-party CBL-Mariner operat
 
 #### What is the recommended RAM memory needed?
 	  
-EFLOW VM  requires a minimum of 2 GB of free memory for the virtual machine to start.  If it has less than 2 GB free, then the VM will fail to start since the host can't allocate the requested memory to the VM. Furthermore, it's important to highlight that the amount of RAM that needs to be allocated to the VM is highly dependent on the workload that is being deployed o the VM.
+EFLOW VM  requires a minimum of 1 GB of free memory for the virtual machine to start.  If it has less than 1 GB free, then the VM will fail to start since the host can't allocate the requested memory to the VM. Furthermore, it's important to highlight that the amount of RAM that needs to be allocated to the VM is highly dependent on the workload that is being deployed o the VM.
 <br><br>
 
 #### Issue: Reduce EFLOW memory footprint
