@@ -8,7 +8,7 @@
 
 #### Can I share files or folders between the Windows host and the EFLOW VM?  
 
-As we moved from WMMS to HCS, we are not supporting file/folder sharing anymore. However, it is something that we may include in the future. For interoperability, please check our [EFLOW Interoperability samples](https://aka.ms/AzEFLOW-Samples).
+As we moved to our GA version, we are not supporting file/folder sharing anymore. However, it is something that we may include in the future. Still, you can share data between Windows apps and Linux modules using our interoperability sample code; please them at [EFLOW Interoperability samples](https://aka.ms/AzEFLOW-Samples).
 <br><br>
 
 #### How can I get some sample apps to test the interoperability between the Windows host and the EFLOW VM?
