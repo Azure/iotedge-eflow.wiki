@@ -7,6 +7,8 @@
 6. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
 7. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
 8. [Issue: Update failed to install](#issue-update-failed-to-install)
+9. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
+10. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -25,7 +27,7 @@ ELFOW updates are released and installed automatically using Microsoft Update.  
 <br/><br/>
 
 #### Can I use IoT Hub Device Update with EFLOW?
-No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM. The A/B update is also triggered by the Windows update, so no extra steps are needed for installing this update. 
+No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM. The Windows update also triggers the A/B update, so no extra steps are needed for installing this update. 
 <br/><br/>
 
 #### Can updates be downloaded and installed manually?
@@ -41,7 +43,7 @@ Yes, you can report bugs using our [EFLOW GitHub Issues](https://github.com/Azur
 
 #### How can I debug issues with EFLOW?
 
-Start by checking that all the minimum requirements are being met. Also, review our [EFLOW Installation & Configuration](https://github.com/Azure/iotedge-eflow/wiki) guide. In case you want advanced debugging and troubleshooting, it's possible to establish an SSH connection to the EFLOW VM and access the VM logs.
+Start by checking that all the minimum requirements are being met. Also, review our [EFLOW Installation & Configuration](https://github.com/Azure/iotedge-eflow/wiki) guide. If you want advanced debugging and troubleshooting, it's possible to establish an SSH connection to the EFLOW VM and access the VM logs.
 <br><br>
 
 #### How can I check the EFLOW version?
@@ -58,6 +60,15 @@ Start by checking the reason for the update failure by following these steps:
  3) Select Windows Update
  4) Check for "Status" of _Azure IoT Edge for Linux on Windows Update_
 
-If the update failed because of a _"Download error"_, ensure you have sufficient free space on your disk (~300 Mb) and you aren't experiencing connectivity problems. 
+If the update failed because of a _"Download error"_, ensure you have sufficient free space on your disk (~300 Mb), and you aren't experiencing connectivity problems. 
 
-If the update failed because of an _"Installation error"_, ensure you have access to the EFLOW VM (check the VM has IP assigned and you can establish an SSH connection) and retry.
+If the update failed because of an _"Installation error"_, ensure you have access to the EFLOW VM (check the VM has IP assigned, and you can establish an SSH connection) and retry.
+<br><br>
+
+#### Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again
+If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the VM will shutdown but won't start again. If this happens, the user will have to start the EFLOW VM manually using the `Start-EflowVm`.
+<br><br>
+
+#### Issue: Unreachable EFLOW VM after feature update
+If the user runs the `Set-EFlowVmFeature` to turn on/off a feature of the EFLOW VM, the VM will become unreachable. If this happens, the user will have to start the _wssdagent_ manually or reboot the Windows host.
+
