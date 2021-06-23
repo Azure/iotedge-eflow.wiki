@@ -1,16 +1,42 @@
 # PowerShell Commands
-## Hyper-V
-| Description | Command |
-|-------------|---------|
-| ​Get Name of EFLOW VM | `Get-VM \| Where-Object { $_.Name -like '*EFLOW'}` |
 
-## Networking
-| Description | Command |
-|-------------|---------|
-| ​Get Virtual Network Switches | `​Get-VMSwitch `|
-| ​Get Network Switch Details   | `Get-VM \| Where-Object {$_.Name -like '*EFLOW'} \| Get-VMNetworkAdapter` |​
+To get the complete list of EFLOW PowerShell functions, please visit [PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions).
 
-## Windows
-| Description | Command |
-|-------------|---------|
-| ​Check status of WSSDAgent Service | ​`Get-Service wssdagent` |
+<br/>
+
+### Windows Operating System SKU
+| Description | Command | Notes |
+|-------------|---------|-------|
+| Get Operating System SKU | `Get-WmiObject Win32_OperatingSystem).OperatingSystemSKU` | Supported SKU IDs: 4, 7, 8, 12, 13, 27, 37, 39, 40, 48, 49, 52, 53, 69, 70, 72, 79, 80, 84, 112, 114, 121, 122, 125, 126, 127, 128, 129, 130, 138, 139, 145, 161, 162, 164, 165, 171, 172, 188, 191|
+
+### Hyper-V
+| Description | Command | Notes |
+|-------------|---------|-------|
+| ​Verify Hyper-V is installed | `​​Get-WindowsOptionalFeature -Online -FeatureName *Hyper-V*` | Verify the following packages reflect State =  Enabled - Microsoft-Hyper-V, Microsoft-Hyper-V-Management-PowerShell, Microsoft-Hyper-V-Hypervisor |
+
+### Windows 
+| Description | Command | Notes |
+|-------------|---------|-------|
+| ​Check the status of WSSDAgent Service | ​`Get-Service wssdagent` | - |
+| List of the Execution Policy list | ​`Get-ExecutionPolicy -List`| For EFLOW installation, the execution policy of LocalMachine should be AllSigned |
+
+
+### EFLOW PSM
+| Description | Command | Notes |
+|-------------|---------|-------|
+| List of all the public commands for Azure EFLOW | `Get-Command -module AzureEFLOW` | Check public docs: [PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions) |
+
+
+### VM Management
+| Description | Command | Notes |
+|-------------|---------|-------|
+| List of all the HCS VM running | ​`Hcsdiag list` | To check the status of the EFLOW VM, check for the wssdagent line |
+
+
+### Networking
+| Description | Command | Notes |
+|-------------|---------|-------|
+| ​Get Virtual Network Switches | `​Get-VMSwitch `| - |
+| List of all the HNS networks | `Hnsdiag list networks` |​ To check the EFLOW VM network, you’ll need the network ID |
+
+
