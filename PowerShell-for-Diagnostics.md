@@ -1,5 +1,3 @@
-# PowerShell Commands
-
 To get the complete list of EFLOW PowerShell functions, please visit [PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions).
 
 <br/>
