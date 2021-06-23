@@ -17,10 +17,10 @@ Yes, to establish an SSH connection to the EFLOW VM using PowerShell from the Wi
 
 #### Issue: Can't SSH EFLOW VM using username and password
 
-It's not possible to establish an SSH connection to the EFLOW VM using a username and password. To establish a connection, use  the `Connect-EflowVm` command.
+It's not possible to establish an SSH connection to the EFLOW VM using a username and password. To establish a connection, use the `Connect-EflowVm` command.
 <br><br>
 
-#### Can I use the Connect-EflowVm command from a different user account than the one that was used for deployment isn't working
+#### Can I use the Connect-EflowVm command from a different user account than the one that was used for deployment isn't working?
 
 No, for security reasons, the only user allowed to use the `Connect-EflowVm` command is the user who created the EFLOW instance.  
 <br>
