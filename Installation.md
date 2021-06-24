@@ -20,7 +20,7 @@ No, the latest version of WAC has support for Azure IoT Edge for Linux on Window
 
 #### Issue: EFLOW WAC Deployment wizard disappeared
 
-If the wizard disappears, there's no way to bring it up again. The solution is to start the deployment process again. Before reinstalling,  we need to begin by removing EFLOW from the target device by following this step: 
+If the wizard disappears, there's no way to bring it up again. The solution is to start the deployment process again. Before reinstalling,  we need to begin by removing EFLOW from the target device by following these steps: 
 1. Open Settings on Windows 10
 2. Select Add or Remove Programs
 3. Select Azure IoT Edge app
