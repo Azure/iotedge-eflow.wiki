@@ -21,9 +21,8 @@ You can use the PowerShell command `Get-EflowVmAddr`.
 #### How can I get information about the EFLOW VM's switch?	  
 
 You can get extra information about the switch and IP address using Hyper-V Manager
-1. Open Hyper-V Manager
-2. Select the EFLOW VM
-3. Check the Networking Tab for detailed information
+1. Open PowerShell as an Administrator
+2. Run the following command: `(Get-EflowVmName)+'Interface'|Get-EflowNetworkInterface|format-list`
 <br><br>
 
 
