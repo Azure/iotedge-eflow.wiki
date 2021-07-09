@@ -6,9 +6,11 @@
 5. [Can I report bugs?](#can-i-report-bugs)
 6. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
 7. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
-8. [Issue: Update failed to install](#issue-update-failed-to-install)
-9. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
-10. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
+8. [How can I install a Linux package?](#how-can-i-check-the-eflow-version)
+9. [Issue: Update failed to install](#issue-update-failed-to-install)
+10. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
+11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
+
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -51,6 +53,10 @@ Start by checking that all the minimum requirements are being met. Also, review 
 2. Select _Add or Remove Programs_
 3. Select _Azure IoT Edge_ app
 4. Check the version number
+<br><be>
+
+#### How can I install a Linux package?
+CBL-Mariner does not support Apt-Get but rather TDNF as its package manager.  That said, we have purposefully removed the package manager as we do not support modifications to the EFLOW VM image composition.  We do our servicing through Microsoft Update and swap the previous image with the new image using A – B updates.  Doing so would wipe out any composition changes that you would make if you could.
 <br><br>
 
 #### Issue: Update failed to install
