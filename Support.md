@@ -53,7 +53,7 @@ Start by checking that all the minimum requirements are being met. Also, review 
 2. Select _Add or Remove Programs_
 3. Select _Azure IoT Edge_ app
 4. Check the version number
-<br><be>
+<br><br>
 
 #### How can I install a Linux package?
 CBL-Mariner does not support Apt-Get but rather TDNF as its package manager.  That said, we have purposefully removed the package manager as we do not support modifications to the EFLOW VM image composition.  We do our servicing through Microsoft Update and swap the previous image with the new image using A – B updates.  Doing so would wipe out any composition changes that you would make if you could.
