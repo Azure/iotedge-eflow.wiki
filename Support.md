@@ -6,7 +6,7 @@
 5. [Can I report bugs?](#can-i-report-bugs)
 6. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
 7. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
-8. [How can I install a Linux package?](#how-can-i-check-the-eflow-version)
+8. [How can I install a Linux package?](#how-can-i-install-a-linux-package)
 9. [Issue: Update failed to install](#issue-update-failed-to-install)
 10. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
 11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
