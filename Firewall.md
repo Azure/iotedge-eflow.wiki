@@ -17,7 +17,6 @@ In order to persist the iptables rules across reboots, follow these steps:
  1. SSH into the EFLOW VM using the PowerShell `Connect-EflowVm` command.
  2. Once inside the VM, you can check the current rules using the `sudo iptables -L` command.
  3. Finally, to save persist the rules, use the `sudo iptables-save | sudo tee /etc/systemd/scripts/ip4save` command.
-
 <br/><br/>
 
 #### Issue: Difficulty configuring firewall port entry for Azure EFLOW VM
