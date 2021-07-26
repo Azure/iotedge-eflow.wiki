@@ -5,7 +5,7 @@
 4. [Can I run EFLOW inside Azure Stack HCI?](#can-i-run-eflow-inside-azure-stack-hci)
 5. [What is the Linux running inside the EFLOW VM?](#what-is-the-linux-running-inside-the-eflow-vm)
 6. [What is the recommended RAM memory needed?](#what-is-the-recommended-ram-memory-needed)
-7. [What is the disk partition setup?](#what-is-the-recommended-ram-memory-needed)
+7. [What is the disk partition setup?](#what-is-the-disk-partition-setup)
 <br/>
 
 #### What are the core components of Azure IoT Edge for Linux on Windows (EFLOW)?
