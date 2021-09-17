@@ -80,7 +80,7 @@ If the user runs the `Set-EFlowVmFeature` to turn on/off a feature of the EFLOW 
 <br><br>
 
 #### Issue: Double EFLOW Installation
-EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.0) introduced a bug that results in having two instances of EFLOW installation. This is not a supported scenario and will prevent EFLOW from working correctly. 
+EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.0) introduced a bug that results in having two instances of EFLOW. This is not a supported scenario and will prevent EFLOW from working correctly. 
 
 To fix this issue, use the following instructions:
 1) Download [Microsoft Program Install and Uninstall](https://support.microsoft.com/en-us/topic/fix-problems-that-block-programs-from-being-installed-or-removed-cca7d1b6-65a9-3d98-426b-e9f927e1eb4d)
