@@ -10,7 +10,7 @@
 9. [Issue: Update failed to install](#issue-update-failed-to-install)
 10. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
 11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
-
+12. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -77,4 +77,14 @@ If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the
 
 #### Issue: Unreachable EFLOW VM after feature update
 If the user runs the `Set-EFlowVmFeature` to turn on/off a feature of the EFLOW VM, the VM will become unreachable. If this happens, the user will have to start the _wssdagent_ manually or reboot the Windows host.
+<br><be>
+
+#### Issue: Double EFLOW Installation
+EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.0) introduced a bug that results in having two instances of EFLOW installation. This is not a supported scenario and will prevent EFLOW from working correctly. 
+
+
+
+To fix this issue, use the following instructions:
+1) 
+<br><br>
 
