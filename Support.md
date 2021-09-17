@@ -77,7 +77,7 @@ If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the
 
 #### Issue: Unreachable EFLOW VM after feature update
 If the user runs the `Set-EFlowVmFeature` to turn on/off a feature of the EFLOW VM, the VM will become unreachable. If this happens, the user will have to start the _wssdagent_ manually or reboot the Windows host.
-<br><be>
+<br><br>
 
 #### Issue: Double EFLOW Installation
 EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.0) introduced a bug that results in having two instances of EFLOW installation. This is not a supported scenario and will prevent EFLOW from working correctly. 
