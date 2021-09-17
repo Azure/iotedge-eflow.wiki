@@ -82,9 +82,14 @@ If the user runs the `Set-EFlowVmFeature` to turn on/off a feature of the EFLOW 
 #### Issue: Double EFLOW Installation
 EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.0) introduced a bug that results in having two instances of EFLOW installation. This is not a supported scenario and will prevent EFLOW from working correctly. 
 
-
-
 To fix this issue, use the following instructions:
-1) 
+1) Download [Microsoft Program Install and Uninstall](https://support.microsoft.com/en-us/topic/fix-problems-that-block-programs-from-being-installed-or-removed-cca7d1b6-65a9-3d98-426b-e9f927e1eb4d)
+2) Run the downloaded tool
+3) Select _Next_ and wait for the problem detection to end
+4) Select _Uninstalling_
+5) Wait for problem detection ends (can take some minutes)
+6) Select _Azure IoT Edge LTS_ from the list
+7) Select _Yes, try uninstall_ and wait for the uninstallation to finish 
+8) Repeat previous steps with the second installed instance of EFLOW
 <br><br>
 
