@@ -100,7 +100,7 @@ Furthermore, we've found that Docker logs size can be an issue.  To limit Docker
 <br/><br/>
 
 #### Issue: Systemd-Journald high memory usage
-Journald is architected so that the memory usage is bound to the possible maximum of the active log file (the one currently written to). This value can be correlated to the setting of "SystemMaxFileSize" under journals configuration. The lower the value is, the less of the working memory the journald will use. 
+Journald is architected so that the memory usage is bound to the possible maximum of the active log file (the one currently written to). This value can be correlated to the setting of "SystemMaxFileSize" under journald configuration. The lower the value is, the less of the working memory the journald will use. 
 
 By default, the value of "SystemMaxFileSize" is 1/8 of the maximum total logs size (1GB in CBL-Mariner by default), so journald at most will map 250MB (125MB for active system journal + 125MB for active user journal) into the working memory. This value can be changed to meet the user requirements. 
 
