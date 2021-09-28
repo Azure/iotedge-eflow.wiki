@@ -5,7 +5,7 @@ To get the complete list of EFLOW PowerShell functions, please visit [PowerShell
 ### Windows Operating System SKU
 | Description | Command | Notes |
 |-------------|---------|-------|
-| Get Operating System SKU | `Get-WmiObject Win32_OperatingSystem).OperatingSystemSKU` | Supported SKU IDs: 4, 7, 8, 12, 13, 27, 37, 39, 40, 48, 49, 52, 53, 69, 70, 72, 79, 80, 84, 112, 114, 121, 122, 125, 126, 127, 128, 129, 130, 138, 139, 145, 161, 162, 164, 165, 171, 172, 188, 191|
+| (Get Operating System SKU | `Get-WmiObject Win32_OperatingSystem).OperatingSystemSKU` | Supported SKU IDs: 4, 7, 8, 12, 13, 27, 37, 39, 40, 48, 49, 52, 53, 69, 70, 72, 79, 80, 84, 112, 114, 121, 122, 125, 126, 127, 128, 129, 130, 138, 139, 145, 161, 162, 164, 165, 171, 172, 188, 191|
 <br/>
 
 ### Hyper-V
