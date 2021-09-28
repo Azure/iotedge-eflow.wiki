@@ -12,6 +12,7 @@
 11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
 12. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
 13. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
+14. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -96,4 +97,17 @@ EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.
 EFLOW installation will use 16GB VHDX by default. You can change the Disk Size during deployment time, using the `-vmDiskSize`and assigning the size in GB.
 
 Furthermore, we've found that Docker logs size can be an issue.  To limit Docker logs size, check [Docker - Configure logging drivers](https://docs.docker.com/config/containers/logging/configure/).
+<br/><br/>
+
+#### Issue: Systemd-Journald high memory usage
+Journald is architected so that the memory usage is bound to the possible maximum of the active log file (the one currently written to). This value can be correlated to the setting of "SystemMaxFileSize" under journals configuration. The lower the value is, the less of the working memory the journald will use. 
+
+By default, the value of "SystemMaxFileSize" is 1/8 of the maximum total logs size (1GB in CBL-Mariner by default), so journald at most will map 250MB (125MB for active system journal + 125MB for active user journal) into the working memory. This value can be changed to meet the user requirements. 
+
+To modify the value, follow these steps:
+
+1) Modify _/etc/systemd/journald.conf_ to add **"SystemMaxFileSize"** to indirectly cap the journald memory usage
+2) `sudo systemctl daemon-reload`
+3) `sudo systemctl restart systemd-journald`
+4) `sudo journalctl --rotate`
 
