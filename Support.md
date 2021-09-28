@@ -11,6 +11,7 @@
 10. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
 11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
 12. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
+13. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -89,5 +90,10 @@ EFLOW [1.1.2108.0](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2108.
 6) Select _Azure IoT Edge LTS_ from the list
 7) Select _Yes, try uninstall_ and wait for the uninstallation to finish 
 8) Repeat previous steps with the second installed instance of EFLOW
-<br><br>
+<br/><br/>
+
+#### Issue: EFLOW VM is running out of space
+EFLOW installation will use 16GB VHDX by default. You can change the Disk Size during deployment time, using the `-vmDiskSize`and assigning the size in GB.
+
+Furthermore, we've found that Docker logs size can be an issue.  To limit Docker logs size, check [Docker - Configure logging drivers](https://docs.docker.com/config/containers/logging/configure/).
 
