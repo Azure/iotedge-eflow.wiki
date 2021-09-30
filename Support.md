@@ -1,18 +1,19 @@
 ## Table of Contents
 1. [What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?](#what-kind-of-support-does-microsoft-provide-for-azure-iot-edge-for-linux-on-windows-eflow)
 2. [How can I apply updates to EFLOW?](#how-can-i-apply-updates-to-eflow)
-3. [Can I use IoT Hub Device Update with EFLOW?](#can-i-use-iot-hub-device-update-with-eflow)
-4. [Can updates be downloaded and installed manually?](#can-updates-be-downloaded-and-installed-manually)
-5. [Can I report bugs?](#can-i-report-bugs)
-6. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
-7. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
-8. [How can I install a Linux package?](#how-can-i-install-a-linux-package)
-9. [Issue: Update failed to install](#issue-update-failed-to-install)
-10. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
-11. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
-12. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
-13. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
-14. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
+3. [How often will I need to take EFLOW updates?](#how-often-will-i-need-to-take-eflow-updates)
+4. [Can I use IoT Hub Device Update with EFLOW?](#can-i-use-iot-hub-device-update-with-eflow)
+5. [Can updates be downloaded and installed manually?](#can-updates-be-downloaded-and-installed-manually)
+6. [Can I report bugs?](#can-i-report-bugs)
+7. [How can I debug issues with EFLOW?](#how-can-i-debug-issues-with-eflow)
+8. [How can I check the EFLOW version?](#how-can-i-check-the-eflow-version)
+9. [How can I install a Linux package?](#how-can-i-install-a-linux-package)
+10. [Issue: Update failed to install](#issue-update-failed-to-install)
+11. [Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again](#issue-reboot-the-eflow-vm-from-inside-vm-will-stop-the-vm-but-wont-start-again)
+12. [Issue: Unreachable EFLOW VM after feature update](#issue-unreachable-eflow-vm-after-feature-update)
+13. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
+14. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
+15. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -29,6 +30,10 @@ ELFOW updates are released and installed automatically using Microsoft Update.  
  4) Select Advanced options
  5) Turn on the _Receive updates for other Microsoft products when you update Windows_.	 
 <br/><br/>
+
+#### How often will I need to take EFLOW updates?
+EFLOW has a monthly cadence for the LTS version. All the updates should be applied in order to get the next update. For example, if you are in version 1.1.2106.0, and want to get to version 1.1.2109.0, you’ll have to install 1.1.2107.0 and 1.1.2108.0 before getting to the latest one. All this is handled by Microsoft Update, and there's no user interaction needed.  
+<br/>
 
 #### Can I use IoT Hub Device Update with EFLOW?
 No, EFLOW uses Microsoft Update for the Windows host and A/B Update for Linux VM. The Windows update also triggers the A/B update, so no extra steps are needed for installing this update. 
