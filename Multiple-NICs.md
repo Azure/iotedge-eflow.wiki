@@ -1,6 +1,6 @@
 ## How to assign a new NIC to the EFLOW VM?
 
-To assign a new NIC to the EFLOW VM, there are two steps needed. 
+To assign a new NIC to the EFLOW VM, two steps are needed. 
 
 1. Add a new network to the VM. You can do that by using the `Add-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
 
@@ -40,7 +40,7 @@ List the networks assigned to the EFLOW VM.
 <br/>
 
 #### Get-EflowVmEndpoint
-List the network interfaces/endpoints assigned to the EFLOW VM
+List the network interfaces/endpoints assigned to the EFLOW VM.
 
 | Parameter | Accepted values | Comments |
 | --------- | --------------- | -------- |
@@ -51,7 +51,7 @@ List the network interfaces/endpoints assigned to the EFLOW VM
 
 To remove an assigned NIC from the EFLOW VM, there are two steps needed. 
 
-2. Remove the network endpoint from the VM.  You can do that by using the `Remove-EflowVmEndpoint` command. This is the main command to remove a network VM endpoint to the EFLOW VM. 
+1. Remove the network endpoint from the VM.  You can do that by using the `Remove-EflowVmEndpoint` command. This is the main command to remove a network VM endpoint to the EFLOW VM. 
 
 #### Add-EflowVmEndpoint
 
@@ -61,7 +61,7 @@ To remove an assigned NIC from the EFLOW VM, there are two steps needed.
 
 <br/>
 
-2. Remove the network from the VM. You can do that by using the `Add-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
+2. Remove the network from the VM. You can do that by using the `Remove-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
 
 #### Remove-EflowNetwork
 
