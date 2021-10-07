@@ -85,7 +85,7 @@ If the update failed because of an _"Installation error"_, ensure you have acces
 <br><br>
 
 #### Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again
-If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the VM will shut down but won't start again. If this happens, the user will have to start the EFLOW VM manually using the `Start-EflowVm`. In order to reboot the EFLOW VM, the suggested way is to always use `Stop-EflowVm` and then `Start-EflowVm`
+If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the VM will shut down but won't start again. If this happens, the user will have to start the EFLOW VM manually using the `Start-EflowVm`. In order to reboot the EFLOW VM, the suggested way is to always use `Stop-EflowVm` and then `Start-EflowVm`.
 <br><br>
 
 #### Issue: Unreachable EFLOW VM after feature update
