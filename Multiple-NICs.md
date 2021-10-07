@@ -1,3 +1,8 @@
+### :warning: Important
+**Multiple NIC support is a feature that is currently in beta version.** **The PowerShell functions below may change in the future.** **Do not use this feature for Production deployments.**
+
+<br/>
+
 ## How to assign a new NIC to the EFLOW VM?
 
 To assign a new NIC to the EFLOW VM, two steps are needed. 
