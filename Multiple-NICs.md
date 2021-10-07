@@ -47,11 +47,11 @@ List the network interfaces/endpoints assigned to the EFLOW VM.
 
 ## How to remove an assigned NIC to the EFLOW VM?
 
-To remove an assigned NIC from the EFLOW VM, there are two steps needed. 
+To remove an assigned NIC from the EFLOW VM, two steps are needed. 
 
 1. Remove the network endpoint from the VM.  You can do that by using the `Remove-EflowVmEndpoint` command. This is the main command to remove a network VM endpoint to the EFLOW VM. 
 
-#### Add-EflowVmEndpoint
+#### Remove-EflowVmEndpoint
 
 | Parameter | Accepted values | Comments |
 | --------- | --------------- | -------- |
