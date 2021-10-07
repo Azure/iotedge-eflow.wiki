@@ -37,8 +37,6 @@ List the networks assigned to the EFLOW VM.
 | --------- | --------------- | -------- |
 | vswitchName| String  | Name of the virtual switch. |
 
-<br/>
-
 #### Get-EflowVmEndpoint
 List the network interfaces/endpoints assigned to the EFLOW VM.
 
