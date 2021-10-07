@@ -45,6 +45,8 @@ List the network interfaces/endpoints assigned to the EFLOW VM.
 | vswitchName| String  | Name of the virtual switch. |
 
 <br/>
+
+
 ## How to remove an assigned NIC to the EFLOW VM?
 
 To remove an assigned NIC from the EFLOW VM, two steps are needed. 
