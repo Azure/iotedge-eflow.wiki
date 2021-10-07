@@ -15,6 +15,7 @@
 14. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
 15. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 16. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
+17. [Issue: Reboot after feature update won't start the WSSDAgent]()
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -84,7 +85,7 @@ If the update failed because of an _"Installation error"_, ensure you have acces
 <br><br>
 
 #### Issue: Reboot the EFLOW VM from inside VM will stop the VM but won't start again
-If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the VM will shutdown but won't start again. If this happens, the user will have to start the EFLOW VM manually using the `Start-EflowVm`.
+If the user runs `sudo reboot` or `sudo shutdown -r now` from inside the VM, the VM will shut down but won't start again. If this happens, the user will have to start the EFLOW VM manually using the `Start-EflowVm`.
 <br><br>
 
 #### Issue: Unreachable EFLOW VM after feature update
@@ -121,3 +122,9 @@ To modify the value, follow these steps:
 3) `sudo systemctl restart systemd-journald`
 4) `sudo journalctl --rotate`
 
+
+#### Issue: Reboot after feature update won't start the WSSDAgent
+When the host reboots after a feature update, it's possible that the wssdagent service won't start. If that's the case, the user won't be able to connect to the EFLOW VM or Start/Stop the VM.
+To fix it, there are two alternatives:
+1. Manually start the Service (Open Services -> Look for WSSD Agent Service -> Restart the service)
+2. Reboot the Windows host.
