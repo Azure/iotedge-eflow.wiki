@@ -52,4 +52,20 @@ To solve this problem, follow these steps:
 #### Issue: IoT Edge module with CUDA support: OCI runtime create failed
 To solve this problem, follow step 11 on [Configure and run a module on GPU on Azure Stack Edge Pro device](https://docs.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-gpu-modules). 
 
+## How to assign a new NIC to the EFLOW VM?
+
+In order to assign a new NIC to the EFLOW VM, there are two steps needed. 
+
+First, you'll have to add a new network to the VM. You can do that, by using the `Add-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
+
+| Parameter | Accepted values | Comments |
+| --------- | --------------- | -------- |
+| vswitchName| **Yes** or **No** | Name of the virtual switch. |
+| vswitchType| **External** or **Internal** | Type of the virtual switch. |
+
+
+
+
+
+
 
