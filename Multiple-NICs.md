@@ -25,7 +25,7 @@ To assign a new NIC to the EFLOW VM, there are two steps needed.
 | ip4PrefixLength| IPv4 Prefix Length of the subnet | Ipv4 subnet prefix length, only valid when static Ipv4 address is specified. |
 | ip4GatewayAddress| IPv4 Address of the subnet gateway | Gateway Ipv4 address, only valid when static Ipv4 address is specified. |
 
-
+<br/><br/>
 
 ## How to list assigned NIsC to the EFLOW VM?
 
