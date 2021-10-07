@@ -27,7 +27,7 @@ To assign a new NIC to the EFLOW VM, there are two steps needed.
 
 <br/><br/>
 
-## How to list assigned NIsC to the EFLOW VM?
+## How to list assigned NICs to the EFLOW VM?
 
 #### Get-EflowNetwork
 
