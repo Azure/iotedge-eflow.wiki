@@ -32,7 +32,7 @@ You can get extra information about the switch and IP address using Hyper-V Mana
 To configure a static IP, follow these steps:
 1. Create a new .network* file with the eht0 selector.  For more information on creating and configuring a network file, check [systemd-networkd docs](https://wiki.archlinux.org/index.php/systemd-networkd). 
 2. Configure the interface parameters
-3. Once created and save, restart the systemd-network.service using the command `systemctl restart systemd-networkd`	 
+3. Once created and saved, restart the systemd-network.service using the command `systemctl restart systemd-networkd`	 
 <br>
 
 #### Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM
@@ -52,19 +52,32 @@ To solve this problem, follow these steps:
 #### Issue: IoT Edge module with CUDA support: OCI runtime create failed
 To solve this problem, follow step 11 on [Configure and run a module on GPU on Azure Stack Edge Pro device](https://docs.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-gpu-modules). 
 
+<br/><br/>
+
 ## How to assign a new NIC to the EFLOW VM?
 
-In order to assign a new NIC to the EFLOW VM, there are two steps needed. 
+To assign a new NIC to the EFLOW VM, there are two steps needed. 
 
-First, you'll have to add a new network to the VM. You can do that, by using the `Add-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
+1. Add a new network to the VM. You can do that by using the `Add-EflowNetwork` command. This is the main command to assign a virtual switch network to the EFLOW VM. 
+
+### Add-EflowNetwork
 
 | Parameter | Accepted values | Comments |
 | --------- | --------------- | -------- |
-| vswitchName| **Yes** or **No** | Name of the virtual switch. |
+| vswitchName| String  | Name of the virtual switch. |
 | vswitchType| **External** or **Internal** | Type of the virtual switch. |
 
+2. Add a new network endpoint to the VM.  You can do that by using the `Add-EflowVmEndpoint` command. This is the main command to assign a new network VM endpoint to the EFLOW VM. 
 
+### Add-EflowVmEndpoint
 
+| Parameter | Accepted values | Comments |
+| --------- | --------------- | -------- |
+| vswitchName| String  | Name of the virtual switch. |
+| vendpointName| String | Name of the Endpoint. |
+| ip4Address| IPv4 Address in the range of the DCHP Server Scope | Static Ipv4 address of the EFLOW VM. |
+| ip4PrefixLength| IPv4 Prefix Length of the subnet | Ipv4 subnet prefix length, only valid when static Ipv4 address is specified. |
+| ip4GatewayAddress| IPv4 Address of the subnet gateway | Gateway Ipv4 address, only valid when static Ipv4 address is specified. |
 
 
 
