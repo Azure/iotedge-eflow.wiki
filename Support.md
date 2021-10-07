@@ -15,7 +15,7 @@
 14. [Issue: Double EFLOW Installation](#issue-double-eflow-installation)
 15. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 16. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
-17. [Issue: Reboot after feature update won't start the WSSDAgent]()
+17. [Issue: Reboot after feature update won't start the WSSDAgent](#issue-reboot-after-feature-update-wont-start-the-wssdagent)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -121,7 +121,7 @@ To modify the value, follow these steps:
 2) `sudo systemctl daemon-reload`
 3) `sudo systemctl restart systemd-journald`
 4) `sudo journalctl --rotate`
-
+<br/><br/>
 
 #### Issue: Reboot after feature update won't start the WSSDAgent
 When the host reboots after a feature update, it's possible that the wssdagent service won't start. If that's the case, the user won't be able to connect to the EFLOW VM or Start/Stop the VM.
