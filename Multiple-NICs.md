@@ -16,6 +16,8 @@ To assign a new NIC to the EFLOW VM, two steps are needed.
 | vswitchName| String  | Name of the virtual switch. |
 | vswitchType| **External** or **Internal** | Type of the virtual switch. |
 
+E.g. To add a new _External_ switch name _ExtEFLOW_ the command would be: `Add-EflowNetwork -vSwitchName ExtEFLOW -vswitchType External`.
+
 <br/>
 
 2. Add a new network endpoint to the VM.  You can do that by using the `Add-EflowVmEndpoint` command. This is the main command to assign a new network VM endpoint to the EFLOW VM. 
@@ -26,9 +28,12 @@ To assign a new NIC to the EFLOW VM, two steps are needed.
 | --------- | --------------- | -------- |
 | vswitchName| String  | Name of the virtual switch. |
 | vendpointName| String | Name of the Endpoint. |
-| ip4Address| IPv4 Address in the range of the DCHP Server Scope | Static Ipv4 address of the EFLOW VM. |
-| ip4PrefixLength| IPv4 Prefix Length of the subnet | Ipv4 subnet prefix length, only valid when static Ipv4 address is specified. |
-| ip4GatewayAddress| IPv4 Address of the subnet gateway | Gateway Ipv4 address, only valid when static Ipv4 address is specified. |
+| ip4Address| **(Optional)** IPv4 Address in the range of the DCHP Server Scope | Static Ipv4 address of the EFLOW VM. |
+| ip4PrefixLength|  **(Optional)** IPv4 Prefix Length of the subnet | Ipv4 subnet prefix length, only valid when static Ipv4 address is specified. |
+| ip4GatewayAddress|  **(Optional)** IPv4 Address of the subnet gateway | Gateway Ipv4 address, only valid when static Ipv4 address is specified. |
+
+E.g. To add a new _EFLOWExternalEndpoint_ network endpoint based on the _ExtEFLOW_ switch, using static IP (192.168.0.2 - GW: 192.168.0.1) the command would be: `Add-EflowVmEndpoint -vSwitchName ExtEFLOW -vendpointName EFLOWExternalEndpoint -ip4Address 192.168.0.2 -ip4PrefixLength 24 -ip4GatewayAddress 192.168.0.1`.
+
 
 <br/>
 
