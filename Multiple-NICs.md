@@ -45,14 +45,14 @@ List the networks assigned to the EFLOW VM.
 
 | Parameter | Accepted values | Comments |
 | --------- | --------------- | -------- |
-| vswitchName| String  | Name of the virtual switch. |
+| vswitchName| **(Optional)** String  | Name of the virtual switch. |
 
 #### Get-EflowVmEndpoint
 List the network interfaces/endpoints assigned to the EFLOW VM.
 
 | Parameter | Accepted values | Comments |
 | --------- | --------------- | -------- |
-| vswitchName| String  | Name of the virtual switch. |
+| vswitchName| **(Optional)** String  | Name of the virtual switch. |
 
 <br/>
 
