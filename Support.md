@@ -141,7 +141,7 @@ Address:        127.0.0.11#53
 Non-authoritative answer:
 *** Can't find westus2.api.cognitive.microsoft.com: No answer
 
-(There are Docker logs which can be more accurately identifying the issue, but it comes with more stesps to set up. Let me know if you want it to be included as troubleshooting steps.)
+(There are Docker logs which can be more accurately identifying the issue, but it comes with more steps to set up.)
 
 If they see this "No answer" in the response, then they can try to apply their reachable DNS server by the following two methods:
 
