@@ -16,7 +16,7 @@
 15. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 16. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
 17. [Issue: Reboot after feature update won't start the WSSDAgent](#issue-reboot-after-feature-update-wont-start-the-wssdagent)
-18. [Issue: DNS name resolution with MCR (#issue:-dns-name-resolution-with-mcr)
+18. [Issue: DNS name resolution with MCR](#issue:-dns-name-resolution-with-mcr)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -133,7 +133,7 @@ To fix it, there are two alternatives:
 #### Issue: DNS name resolution with MCR
 If the user is suspecting they are hitting this issue, assume they have a suspecting domain name. (E.g., "westus2.api.cognitive.microsoft.com"), first they can run the following to make sure the DNS queries not going through:
 
-$ Invoke-EflowVmSshCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"
+**$ Invoke-EflowVmSshCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"**
 
 Server:         127.0.0.11 
 Address:        127.0.0.11#53
@@ -145,6 +145,6 @@ Non-authoritative answer:
 
 If they see this "No answer" in the response, then they can try to apply their reachable DNS server by the following two methods:
 
-•	Method 1: Apply the DNS setting globally to the EFLOW VM
-$ Invoke-EflowVmSshCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"
-•	Method 2: Apply the DNS setting individually for a IoT Edge Module
+1. Method 1: Apply the DNS setting globally to the EFLOW VM
+**> $ Invoke-EflowVmSshCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"**
+1. Method 2: Apply the DNS setting individually for a IoT Edge Module
