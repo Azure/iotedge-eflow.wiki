@@ -16,7 +16,7 @@
 15. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 16. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
 17. [Issue: Reboot after feature update won't start the WSSDAgent](#issue-reboot-after-feature-update-wont-start-the-wssdagent)
-18. [Issue: DNS name resolution with MCR](#issue:-dns-name-resolution-with-mcr)
+18. [Issue: DNS name resolution with MCR](#issue-dns-name-resolution-with-mcr)
 <br/>
 
 #### What kind of support does Microsoft provide for Azure IoT Edge for Linux on Windows (EFLOW)?
