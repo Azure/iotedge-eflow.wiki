@@ -40,6 +40,8 @@ To get the complete list of EFLOW PowerShell functions, please visit [PowerShell
 | List of all the HNS networks | `Hnsdiag list networks` |​ To check the EFLOW VM network, you’ll need the network ID |
 | ​Get Virtual Machine IP Address | `​Get-EflowVmAddr `| - |
 | ​Get information about the EFLOW VM's switch |`(Get-EflowVmName) + "Interface" \| Get-EflowNetworkInterface \| Format-List`| - |
+| Ping IP from Windows host | `​ping www.microsoft.com`| You can change the URL with any other address or IP |
+| Ping IP from EFLOW VM | `​Invoke-EflowVmCommand “ping -c 1 www.microsoft.com”`| You can change the URL with any other address or IP |
 
 #### How can I configure EFLOW VM's network?	  
 
