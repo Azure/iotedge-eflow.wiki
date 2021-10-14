@@ -129,6 +129,7 @@ When the host reboots after a feature update, it's possible that the wssdagent s
 To fix it, there are two alternatives:
 1. Manually start the Service (Open Services -> Look for WSSD Agent Service -> Restart the service)
 2. Reboot the Windows host.
+<br/><br/>
 
 #### Issue: DNS name resolution with MCR
 If the user is suspecting they are hitting this issue, assume they have a suspecting domain name. (E.g., "westus2.api.cognitive.microsoft.com"), first they can run the following to make sure the DNS queries not going through:
