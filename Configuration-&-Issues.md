@@ -1,31 +1,9 @@
 ## Table of Contents
-1. [How can I configure EFLOW VM's network?](#how-can-i-configure-eflow-vms-network)
-2. [How can I know the EFLOW VM's IP address?](#how-can-i-know-the-eflow-vms-ip-address)
-3. [How can I get information about the EFLOW VM's switch?](#how-can-i-know-the-eflow-vms-ip-address)
-4. [Issue: Can't configure static IP and MTU for EFLOW VM](#issue-cant-configure-static-ip-and-mtu-for-eflow-vm)
-5. [Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM](#issue-lost-ssh-connectivity-after-creating-an-ipvlan-inside-the-eflow-vm)
-6. [Issue: Unreachable wssdagent](#issue-unreachable-wssdagent)
-7. [Issue: IoT Edge module with CUDA support: OCI runtime create failed](#issue-iot-edge-module-with-cuda-support-oci-runtime-create-failed)
+1. [Issue: Can't configure static IP and MTU for EFLOW VM](#issue-cant-configure-static-ip-and-mtu-for-eflow-vm)
+2. [Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM](#issue-lost-ssh-connectivity-after-creating-an-ipvlan-inside-the-eflow-vm)
+3. [Issue: Unreachable wssdagent](#issue-unreachable-wssdagent)
+4. [Issue: IoT Edge module with CUDA support: OCI runtime create failed](#issue-iot-edge-module-with-cuda-support-oci-runtime-create-failed)
 <br>
-
-#### How can I configure EFLOW VM's network?	  
-
-The EFLOW VM uses CBL-Mariner, which includes _systemd-networkd_ for networking-related tasks. For more information about networking, visit [sytemd-networkd page](https://wiki.archlinux.org/index.php/systemd-networkd)
-<br><br>
-
-#### How can I know the EFLOW VM's IP address?	  
-
-You can use the PowerShell command `Get-EflowVmAddr`.
-<br><br>
-
-#### How can I get information about the EFLOW VM's switch?	  
-
-You can get extra information about the switch and IP address using Hyper-V Manager
-1. Open PowerShell as an Administrator
-2. Run the following command: `(Get-EflowVmName)+'Interface' | Get-EflowNetworkInterface | Format-List`
-<br><br>
-
-
 
 #### Issue: Can't configure static IP and MTU for EFLOW VM
 
