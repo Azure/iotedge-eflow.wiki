@@ -38,5 +38,13 @@ To get the complete list of EFLOW PowerShell functions, please visit [PowerShell
 |-------------|---------|-------|
 | ​Get Virtual Network Switches | `​Get-VMSwitch `| - |
 | List of all the HNS networks | `Hnsdiag list networks` |​ To check the EFLOW VM network, you’ll need the network ID |
+| ​Get Virtual Machine IP Address | `​Get-EflowVmAddr `| - |
+| ​Get information about the EFLOW VM's switch |`(Get-EflowVmName) + "Interface" \| Get-EflowNetworkInterface \| Format-List`| - |
+
+#### How can I configure EFLOW VM's network?	  
+
+The EFLOW VM uses CBL-Mariner, which includes _systemd-networkd_ for networking-related tasks. For more information about networking, visit [sytemd-networkd page](https://wiki.archlinux.org/index.php/systemd-networkd)
+<br><br>
+
 
 
