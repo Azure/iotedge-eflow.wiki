@@ -21,10 +21,11 @@ To get the complete list of EFLOW PowerShell functions, please visit [PowerShell
 | List of the Execution Policy list | ​`Get-ExecutionPolicy -List`| For EFLOW installation, the execution policy of LocalMachine should be AllSigned |
 <br/>
 
-### EFLOW PSM
+### EFLOW PSM & Logs
 | Description | Command | Notes |
 |-------------|---------|-------|
 | List of all the public commands for Azure EFLOW | `Get-Command -module AzureEFLOW` | Check public docs: [PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions) |
+| Get EFLOW logs for more troubleshooting information | `Get-EflowLogs` | Check public docs: [Get-EflowLogs - PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions#get-eflowlogs) |
 <br/>
 
 ### VM Management
