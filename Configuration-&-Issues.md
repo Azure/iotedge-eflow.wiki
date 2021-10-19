@@ -3,6 +3,7 @@
 2. [Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM](#issue-lost-ssh-connectivity-after-creating-an-ipvlan-inside-the-eflow-vm)
 3. [Issue: Unreachable wssdagent](#issue-unreachable-wssdagent)
 4. [Issue: IoT Edge module with CUDA support: OCI runtime create failed](#issue-iot-edge-module-with-cuda-support-oci-runtime-create-failed)
+5. [Issue: Failed to connect to the EFLOW VM - VM Runnig]()
 <br>
 
 #### Issue: Can't configure static IP and MTU for EFLOW VM
@@ -29,3 +30,10 @@ To solve this problem, follow these steps:
 
 #### Issue: IoT Edge module with CUDA support: OCI runtime create failed
 To solve this problem, follow step 11 on [Configure and run a module on GPU on Azure Stack Edge Pro device](https://docs.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-gpu-modules). 
+<br/><br/>
+
+#### Issue: Failed to connect to the EFLOW VM - VM Running
+To solve this problem, first, check that the VM is actually up and running using the command `hcsdiag list` and check there's an instance with the _wssdagent_. If it's running, restart the WSSDAgent with the following commands:
+
+1. Stop-Service Wssdagent
+1. Start-Service wssdagent
