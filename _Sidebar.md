@@ -18,7 +18,7 @@
 
 #### Networking
 
-- [Configuration](./Configuration-&-Diagnostics)
+- [Configuration](./Configuration)
 - [SSH into EFLOW VM](./SSH-EFLOW-VM)
 - [Firewall](./Firewall)
 - [Multiple NICs](./Multiple-NICs)
