@@ -59,7 +59,9 @@ The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Googl
 2.	Expand Trusted Publisher \ Certificates folder
 3.	Open Certificate Issued To Microsoft Corporation
 4.	Open Certificate Path and verify that the certificate chain is complete showing the following
- 
+
+![MicrosoftCert](https://github.com/Azure/iotedge-eflow/blob/main/samples/interop-textmsg-consoleapp/Documentation/Images/MicrosoftCert.png)
+
 5.	Open Details tab and select Copy to File
 6.	In the Certificate Export Wizard click Next
 7.	Select DER encoded binary X.509 (.CER) then select Next
