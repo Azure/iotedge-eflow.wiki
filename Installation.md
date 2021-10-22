@@ -5,7 +5,7 @@
 4. [Issue: Deployment failed because of errors with the EFLOW VM creation](#issue-deployment-failed-because-of-errors-with-the-eflow-vm-creation)
 5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
 6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
-7. [Issue: Creation failed when using Window Server 2022 Preview](#issue-creation-failed-when-using-window-server-2022-preview)
+7. [Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid](#issue-creation-failed-when-using-window-server-2022-preview)
 <br>
 
 
@@ -54,5 +54,31 @@ Generally, this problem is caused by a lack of connection to the Windows host. T
 The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Google Chrome, and Microsoft Edge Insider are tested and supported on Windows 10 for WAC. For more information, check out [WAC Docs](https://docs.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview).
 <br><br>
 
-#### Issue: Creation failed when using Window Server 2022 Preview
-Windows Server 2022 it's currently in Preview, and we do not support it. We plan to add support for this version soon.
+#### Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid
+1.	Run CertMgr on a machine that has internet connectivity
+2.	Expand Trusted Publisher \ Certificates folder
+3.	Open Certificate Issued To Microsoft Corporation
+4.	Open Certificate Path and verify that the certificate chain is complete showing the following
+ 
+5.	Open Details tab and select Copy to File
+6.	In the Certificate Export Wizard click Next
+7.	Select DER encoded binary X.509 (.CER) then select Next
+8.	Save file as “Trusted Publisher” then select Next then Finish and OK to confirm Export
+9.	Return to Certificate Path tab and select Microsoft Code Signing PCA 2011 and select View Certificate
+10.	Repeat steps 5-8 naming this one “Intermediate CA”
+11.	Select OK to close this certificate returning back to the view of #4 above
+12.	Select Microsoft Root Certificate Authority 2011 and select View Certificate
+13.	Repeats steps 5-8 naming this one “Root CA”
+14.	Close all certificates and CertMgr
+15.	Copy all three certificates to the target device you need to repair.
+16.	On the Target device right click on “Root CA” and select Install Certificate
+17.	Store Location = Local Machine and select Next
+18.	Select Place all certificates in the following store then select Browse and choose Trusted Root Certification Authorities, OK then Next and Finish and OK to confirmation
+19.	Right click on “Intermediate CA” and select Install Certificate
+20.	Store Location = Local Machine and select Next
+21.	Select Place all certificates in the following store then select Browse and choose Intermediate Certificate Authorities, OK then Next and Finish and OK to confirmation
+22.	Right click on “Trusted Publisher” and select Install Certificate
+23.	Store Location = Local Machine and select Next
+24.	Select Place all certificates in following store then select Browse and choose Trusted Publishers, OK then Next and Finish and OK to confirmation
+25.	Now run CertMgr on the target device 
+26.	Under Trusted Publishers\Certificates open Microsoft Corporation and select Certification Path.  You should see the same thing from step 4 above.
