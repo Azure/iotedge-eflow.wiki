@@ -6,6 +6,7 @@
 5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
 6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
 7. [Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid](#issue-certificate-trust-problem-with-deploy-eflow---signature-is-not-valid)
+8. [Issue: EFLOW 1.1.2111.17111 Update - Cannot deploy using static IP]()
 <br>
 
 
@@ -84,3 +85,17 @@ The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Googl
 24.	Select Place all certificates in following store then select Browse and choose Trusted Publishers, OK then Next and Finish and OK to confirmation
 25.	Now run CertMgr on the target device 
 26.	Under Trusted Publishers\Certificates open Microsoft Corporation and select Certification Path.  You should see the same thing from step 4 above.
+<br><br>
+
+#### Issue: EFLOW 1.1.2111.17111 Update - Cannot deploy using static IP
+The EFLOW [1.1.2111.17111 update](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2111.17111) introduced a bug in the way we handle Static IP. This bug is only present in fresh MSI installations. To use Static IP, use the following instructions:
+
+1. Deploy EFLOW VM using Static IP
+2. Deployment will fail due to unable to establish an SSH connection between the Windows host and the EFLOW VM.
+3. Open an elevated PowerShell session
+4. Run the following commands:
+```powershell
+Remove-Module AzureEflow
+Import-Module AzureEflow.psm1
+Update-EflowVMConfig -vmSizeDefinition Custom
+````
