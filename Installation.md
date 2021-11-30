@@ -6,7 +6,7 @@
 5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
 6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
 7. [Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid](#issue-certificate-trust-problem-with-deploy-eflow---signature-is-not-valid)
-8. [Issue: EFLOW 1.1.2111.17111 Update - Cannot deploy using static IP]()
+8. [Issue: EFLOW 1.1.2111.17111 Update - Cannot deploy using static IP](#issue-eflow-11211117111-update---cannot-deploy-using-static-ip)
 <br>
 
 
