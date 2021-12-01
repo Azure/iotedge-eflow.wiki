@@ -1,3 +1,5 @@
+For more information about EFLOW PowerShell cmdlets, check [PowerShell functions for Azure IoT Edge for Linux on Windows](https://docs.microsoft.com/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions).
+
 ## How to assign a new NIC to the EFLOW VM?
 
 To assign a new NIC to the EFLOW VM, two steps are needed. 
