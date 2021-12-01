@@ -88,7 +88,9 @@ The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Googl
 <br><br>
 
 #### Issue: EFLOW 1.1.2111.17111 Update - Cannot deploy using static IP
-The EFLOW [1.1.2111.17111 update](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2111.17111) introduced a bug in the way we handle Static IP. This bug is only present in fresh MSI installations. To use Static IP, use the following instructions:
+The EFLOW [1.1.2111.17111 update](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2111.17111) introduced a bug in the way we handle Static IP. This bug is only present in fresh MSI installations. 
+
+To use Static IP on Server SKUs, use the following instructions:
 
 1. Deploy EFLOW VM using Static IP
 2. Deployment will fail due to unable to establish an SSH connection between the Windows host and the EFLOW VM.
@@ -99,3 +101,9 @@ Remove-Module AzureEflow
 Import-Module AzureEflow.psm1
 Update-EflowVMConfig -vmSizeDefinition Custom
 ````
+
+To use Static IP on Client SKUs, use the following instructions:
+
+1. Install EFLOW [1.1.2109.0 update](https://github.com/Azure/iotedge-eflow/releases/tag/1.1.2109.0). You can download the MSI from [here](https://aka.ms/AzEFLOW-1_1_2109_0).
+2. Deploy EFLOW using Static IP.
+3. Turn on the MU updates, and get EFLOW updated to the latest version.
