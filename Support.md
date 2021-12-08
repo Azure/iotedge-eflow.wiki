@@ -134,7 +134,7 @@ To fix it, there are two alternatives:
 #### Issue: DNS name resolution with MCR
 If the user is suspecting they are hitting this issue, assume they have a suspecting domain name. (E.g., "westus2.api.cognitive.microsoft.com"), first they can run the following to make sure the DNS queries not going through:
 
-`Invoke-EflowVmSshCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"`
+`Invoke-EflowVmCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"`
 
 Server:         127.0.0.11 
 Address:        127.0.0.11#53
@@ -147,5 +147,5 @@ Non-authoritative answer:
 If they see this "No answer" in the response, then they can try to apply their reachable DNS server by the following two methods:
 
 *  Method 1: Apply the DNS setting globally to the EFLOW VM
-> `Invoke-EflowVmSshCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
+> `Invoke-EflowVmCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
 *  Method 2: Apply the DNS setting individually for a IoT Edge Module
