@@ -39,9 +39,37 @@ To configure a port rule in the EFLOW VM's firewall, follow these steps:
 #### Issue: Failed device discovery using multicast
   
 Generally, these network problems are related to the firewall's configuration.  
-- First, we need to start by checking the EFLOW VM's firewall (implemented using [Iptables](https://linux.die.net/man/8/iptables)) is allowing multicast traffic by creating an SSH connection (`Connect-EflowVm`) to the VM and using the command `sudo iptables -L`. 
-- If needed, add the necessary rules in the firewall and check again. After changing firewall rules, ensure you save them persistently across reboots ([persist iptables](https://www.cyberciti.biz/faq/how-to-save-iptables-firewall-rules-permanently-on-linux)). 
- - If the problem persists, you can disable the iptables using the command `sudo systemctl stop iptables`. 
 
-**IMPORTANT:** Once finished, make sure the system is rebooted or use the command `sudo systemctl stop iptables` to turn on the firewall again.
-<br><br>
+First, to do device discovery via multicast, the Hyper-V VM must be configured to use an external switch:
+`Deploy-Eflow -vswitchType External -vswitchName "External Virtual Switch"`
+
+Second, the IoT Edge custom module must be configured to use the host network via the container create options:
+```
+{
+  "HostConfig": {
+    "NetworkMode": "host"
+  },
+  "NetworkingConfig": {
+    "EndpointsConfig": {
+      "host": {}
+    }
+  }
+}
+```
+
+Lastly, the firewall must be configured to allow the traffic specific to your device discovery.  For example, for SNMP multicast discovery, the following rules would be set:
+* `sudo iptables -A INPUT -p udp --dport 161 -j ACCEPT`
+* `sudo iptables -A INPUT -p tcp --dport 161 -j ACCEPT`
+* `sudo iptables -A INPUT -p udp --sport 161 -j ACCEPT`
+* `sudo iptables -A INPUT -p tcp --sport 161 -j ACCEPT`
+
+If discovery is still not working, try completely disabling the firewall with the following commands to troubleshoot.
+```
+sudo iptables -F
+sudo iptables -X
+sudo iptables -P INPUT ACCEPT
+sudo iptables -P OUTPUT ACCEPT
+sudo iptables -P FORWARD ACCEPT
+```
+
+To persist your firewall changes,  see [Save iptables firewall rules permanently](https://www.cyberciti.biz/faq/how-to-save-iptables-firewall-rules-permanently-on-linux/).
