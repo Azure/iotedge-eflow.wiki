@@ -8,7 +8,7 @@
 
 #### Issue: Can't configure static IP and MTU for EFLOW VM
 
-To configure a static IP, check the Static IP parameters of the `Deploy-Eflow` cmdlet. For more information, check [PowerShell functions for IoT Edge for Linux on Windows](https://docs.microsoft.com/en-us/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions?view=iotedge-2018-06)
+To configure a static IP, check the Static IP parameters of the `Deploy-Eflow` cmdlet. For more information, check [PowerShell functions for IoT Edge for Linux on Windows](https://docs.microsoft.com/en-us/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions?view=iotedge-2018-06).
 
 #### Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM
 
