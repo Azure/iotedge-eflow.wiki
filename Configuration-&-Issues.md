@@ -8,11 +8,7 @@
 
 #### Issue: Can't configure static IP and MTU for EFLOW VM
 
-To configure a static IP, follow these steps:
-1. Create a new .network* file with the eht0 selector.  For more information on creating and configuring a network file, check [systemd-networkd docs](https://wiki.archlinux.org/index.php/systemd-networkd). 
-2. Configure the interface parameters
-3. Once created and saved, restart the systemd-network.service using the command `systemctl restart systemd-networkd`	 
-<br>
+To configure a static IP, check the Static IP parameters of the `Deploy-Eflow` cmdlet. For more information, check [PowerShell functions for IoT Edge for Linux on Windows](https://docs.microsoft.com/en-us/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions?view=iotedge-2018-06)
 
 #### Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM
 
