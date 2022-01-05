@@ -148,4 +148,4 @@ If they see this "No answer" in the response, then they can try to apply their r
 
 *  Method 1: Apply the DNS setting globally to the EFLOW VM
 > `Invoke-EflowVmCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
-*  Method 2: Apply the DNS setting individually for a IoT Edge Module
+*  Method 2: Apply the DNS setting individually for a IoT Edge Module - For more information check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
