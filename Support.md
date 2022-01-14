@@ -134,7 +134,7 @@ To fix it, there are two alternatives:
 
 
 #### Issue: DNS name resolution failed
-If the user DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address use the following command:
+If the user EFLOW VM DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address use the following command:
 
 > `Invoke-EflowVmCommand "echo DNS=<dns-server-ip> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
 
