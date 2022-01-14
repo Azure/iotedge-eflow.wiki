@@ -136,8 +136,9 @@ To fix it, there are two alternatives:
 #### Issue: DNS name resolution failed
 If the user DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address use the following command:
 
-> `Invoke-EflowVmCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
+> `Invoke-EflowVmCommand "echo DNS=<dns-server-ip> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
 
+<br/>
 
 #### Issue: DNS name resolution with MCR
 If the user is suspecting they are hitting this issue, assume they have a suspecting domain name. (E.g., "westus2.api.cognitive.microsoft.com"), first they can run the following to make sure the DNS queries not going through:
