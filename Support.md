@@ -16,6 +16,7 @@
 15. [Issue: EFLOW VM is running out of space](#issue-eflow-vm-is-running-out-of-space)
 16. [Issue: Systemd-Journald high memory usage](#issue-systemd-journald-high-memory-usage)
 17. [Issue: Reboot after feature update won't start the WSSDAgent](#issue-reboot-after-feature-update-wont-start-the-wssdagent)
+18. [Issue: DNS name resolution failed](#issue-dns-name-resolution-failed)
 18. [Issue: DNS name resolution with MCR](#issue-dns-name-resolution-with-mcr)
 <br/>
 
@@ -130,6 +131,13 @@ To fix it, there are two alternatives:
 1. Manually start the Service (Open Services -> Look for WSSD Agent Service -> Restart the service)
 2. Reboot the Windows host.
 <br/><br/>
+
+
+#### Issue: DNS name resolution failed
+If the user DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address use the following command:
+
+> `Invoke-EflowVmCommand "echo DNS=8.8.8.8 | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
+
 
 #### Issue: DNS name resolution with MCR
 If the user is suspecting they are hitting this issue, assume they have a suspecting domain name. (E.g., "westus2.api.cognitive.microsoft.com"), first they can run the following to make sure the DNS queries not going through:
