@@ -28,9 +28,8 @@ Yes, it's possible to deploy an EFLOW instance inside a VM using nested virtuali
 Yes, Azure Stack HCI is based on Windows Server, so it's supported. To install and provision a device using Azure Stack HCI, follow the [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-on-windows) guide.
 
 _There are some bugs reported and we are currently working to fix them in our next update. The reported problems are:_
-* _WAC installation isn't working correctly, so use the PowerShell option_
-* _The PowerShell `Deploy-Eflow` script fails somewhere during the first run, but succeeds the second time._*
-* _EFLOW command line cannot be reached via WAC_
+* _WAC installation is not supported, so use the PowerShell option._
+* _The PowerShell `Deploy-Eflow` script may fail somewhere during the first run, but succeeds the second time._*
 
 <br>
 
