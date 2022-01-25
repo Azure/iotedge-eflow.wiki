@@ -19,7 +19,22 @@ Check the IP addresses of the "_Current DNS Servers_" and "_DNS Servers_" fields
 <br/>
 
 #### How can I check if DNS resolution is working?
-From inside the EFLOW VM, use the `dig` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `dig microsoft.com` command. The output should be something similar to the following:
+There are multiple ways to check the DNS resolution.
+
+First, from inside the EFLOW VM, use the `resolvectl query` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `resolvectl query microsoft.com` command. The output should be something similar to the following:
+
+```
+microsoft.com: 40.112.72.205
+               40.113.200.201
+               13.77.161.179
+               104.215.148.63
+               40.76.4.15
+
+-- Information acquired via protocol DNS in 1.9ms.
+-- Data is authenticated: no
+```
+
+Also, you can use the `dig` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `dig microsoft.com` command. The output should be something similar to the following:
 
 ```
 ; <<>> DiG 9.16.22 <<>> microsoft.com
@@ -44,7 +59,7 @@ microsoft.com.          0       IN      A       40.76.4.15
 ;; SERVER: 127.0
 ```
 
-Also, you can use the `nslookup` command to perform DNS queries and receive: domain names or IP addresses, or any other specific DNS Records. For example, to query the _microsoft.com_ address, use the `nslookup microsoft.com`
+Finally, you can use the `nslookup` command to perform DNS queries and receive: domain names or IP addresses, or any other specific DNS Records. For example, to query the _microsoft.com_ address, use the `nslookup microsoft.com`
 
 ```
 Server:         127.0.0.53
