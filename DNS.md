@@ -107,8 +107,9 @@ Non-authoritative answer:
 
 If you see this "_Non-authoritative answer_" in the response, then you can try setting the DNS Server manually by the following two methods:
 
-*  Method 1: Apply the DNS setting globally to the EFLOW VM:
+*  **Method 1:** Apply the DNS setting globally to the EFLOW VM:
 
-`Invoke-EflowVmCommand "echo DNS=<DNS-Server-IP-Address> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
+     `Invoke-EflowVmCommand "echo DNS=<DNS-Server-IP-Address> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo 
+ systemctl restart docker"`
 
-*  Method 2: Apply the DNS setting individually for an IoT Edge Module - For more information check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
+*  **Method 2:** Apply the DNS setting individually for an IoT Edge Module. For more information check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
