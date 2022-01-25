@@ -5,7 +5,8 @@
 4. [Where can I find the official documentation?](#where-can-I-find-the-official-documentation)
 5. [Where can I find the release notes for versions?](#where-can-i-find-the-release-notes-for-versions)
 6. [What are the steps to deploy an EFLOW instance?](#what-are-the-steps-to-deploy-an-eflow-instance)
-7. [Will Windows continue to support Windows Azure IoT Edge?](#will-windows-continue-to-support-windows-azure-iot-edge)
+7. [Does EFLOW supports Azure IoT Edge 1.2?](#what-are-the-steps-to-deploy-an-eflow-instance)
+8. [Will Windows continue to support Windows Azure IoT Edge?](#will-windows-continue-to-support-windows-azure-iot-edge)
 <br/>
 
 #### What is Azure IoT Edge for Linux on Windows?
@@ -39,7 +40,10 @@ Each version will have its own release notes published on our [EFLOW GitHub](htt
 #### What are the steps to deploy an EFLOW instance?
 
 Review the [Install and provision Azure IoT Edge for Linux on a Windows device](https://aka.ms/AzEFLOW-Install) guide for installing and provisioning Azure EFLOW on a Windows device.
-<br><br>
+<br><be>
+
+#### Does EFLOW supports Azure IoT Edge 1.2?
+Yes, our latest EFLOW Continous Release (CR) version it's based on Azure IoT Edge 1.2. For more information, check [Azure EFLOW CR](https://aka.ms/AzEFLOWCR).
 
 #### Will Windows continue to support Windows Azure IoT Edge?
 
