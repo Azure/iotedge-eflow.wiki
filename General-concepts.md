@@ -38,7 +38,7 @@ Each version will have its own release notes published on our [EFLOW GitHub](htt
 
 #### What are the steps to deploy an EFLOW instance?
 
-Review the [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-on-windows) guide for installing and provisioning Azure EFLOW on a Windows device.
+Review the [Install and provision Azure IoT Edge for Linux on a Windows device](https://aka.ms/AzEFLOW-Install) guide for installing and provisioning Azure EFLOW on a Windows device.
 <br><br>
 
 #### Will Windows continue to support Windows Azure IoT Edge?
