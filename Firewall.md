@@ -9,7 +9,9 @@
 
 #### How can I configure EFLOW VM's firewall?
 
-The EFLOW VM uses CBL-Mariner, which includes an _iptables_ based firewall. For more information about _iptables_,  visit [iptables page](https://linux.die.net/man/8/iptables)
+The EFLOW VM uses CBL-Mariner, which includes an _iptables_ based firewall. For more information about _iptables_,  visit [iptables page](https://linux.die.net/man/8/iptables).
+
+Also, there is a sample PowerShell cmdlet to set up EFLOW VM firewall rules directly from the Windows host. For more information, check [Eflow-Util](https://github.com/Azure/iotedge-eflow/tree/main/eflow-util).
 <br/><br/>
 
 #### How can I persist iptables rules?
