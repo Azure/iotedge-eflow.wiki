@@ -10,6 +10,8 @@
 
 To configure a static IP, check the Static IP parameters of the `Deploy-Eflow` cmdlet. For more information, check [PowerShell functions for IoT Edge for Linux on Windows](https://docs.microsoft.com/en-us/azure/iot-edge/reference-iot-edge-for-linux-on-windows-functions?view=iotedge-2018-06).
 
+<br/>
+
 #### Issue: Lost SSH connectivity after creating an IpVlan inside the EFLOW VM
 
 This problem is related to the _ipvlan _configuration.  By default,  _ipvlan _does not assign unique MAC addresses to the created subinterfaces and uses the same MAC address of the EFLOW VM eht0 interface. For more information, check [MacVlan vs. IpVlan docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhicu.be%2Fmacvlan-vs-ipvlan&data=04%7C01%7Cfcabrera%40microsoft.com%7C7828c0b412544a20778908d8dd1c6942%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637502461392353350%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=bul0%2FxIJfq%2FOxm1uzN%2F0cjufq4wCJ5OpeQhO9VBy3JU%3D&reserved=0).
