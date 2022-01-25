@@ -10,7 +10,7 @@
 
 #### What is Azure IoT Edge for Linux on Windows?
 
-Azure IoT Edge for Linux on Windows (EFLOW) is a solution that allows you to run containerized Linux workloads alongside Windows applications in Windows IoT deployments. Businesses that rely on Windows IoT to power their edge devices can now take advantage of the cloud-native analytics solutions being built in Linux. For more information, review [EFLOW docs](https://docs.microsoft.com/en-us/windows/iot/iot-enterprise/eflow).
+Azure IoT Edge for Linux on Windows (EFLOW) is a solution that allows you to run containerized Linux workloads alongside Windows applications in Windows IoT deployments. Businesses that rely on Windows IoT to power their edge devices can now take advantage of the cloud-native analytics solutions being built in Linux. For more information, review [EFLOW docs](https://aka.ms/AzEFLOW).
 <br><br>
 
 
