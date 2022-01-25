@@ -10,9 +10,9 @@
 #### How can I check the EFLOW VM DNS Servers?
 To check the DNS servers assigned to the EFLOW VM, from inside the EFLOW VM, use the command: `resolvectl status`
 
-The command's output will show a list of the DNS servers configured for each interface. In particular, it's essential to check the eth0 interface status, which will be the default interface for communication.
+The command's output will show a list of the DNS servers configured for each interface. In particular, it's important to check the eth0 interface status, which will be the default interface for communication.
 
-Check the IP addresses of the "Current DNS Servers" and "DNS Servers" fields of the list. If there's no IP, or the IP is not a valid DNS server IP address, then the DNS service won't work. 
+Check the IP addresses of the "_Current DNS Servers_" and "_DNS Servers_" fields of the list. If there's no IP, or the IP is not a valid DNS server IP address, then the DNS service won't work. 
 
 ![Resolvctl](https://github.com/Azure/iotedge-eflow/blob/main/samples/interop-textmsg-consoleapp/Documentation/Images/Resolvctl.png)
 
