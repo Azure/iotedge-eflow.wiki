@@ -68,7 +68,7 @@ Address: 40.76.4.15
 #### How can I configure the EFLOW VM DNS Servers?
 The EFLOW VM uses the _systemd-resolved_ service to manage the DNS resolution. For more information about this service, check [Systemd-resolved](https://wiki.archlinux.org/title/Systemd-resolved).
 
-To set up a specific DNS Server address, edit the _/etc/systemd/resolved.conf/ and change the following section
+To set up a specific DNS Server address, edit the _/etc/systemd/resolved.conf_ and change the following section
 ```
 [Resolve]
 #DNS=
