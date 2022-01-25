@@ -21,5 +21,6 @@
 
 - [Configuration](./Configuration-&-Issues)
 - [SSH into EFLOW VM](./SSH-EFLOW-VM)
+- [DNS](./DNS)
 - [Firewall](./Firewall)
 - [Multiple NICs](./Multiple-NICs)
