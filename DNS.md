@@ -19,9 +19,7 @@ Check the IP addresses of the "_Current DNS Servers_" and "_DNS Servers_" fields
 <br/>
 
 #### How can I check if DNS resolution is working?
-There are multiple ways to check the DNS resolution.
-
-First, from inside the EFLOW VM, use the `resolvectl query` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `resolvectl query microsoft.com` command. The output should be something similar to the following:
+There are multiple ways to check the DNS resolution. First, from inside the EFLOW VM, use the `resolvectl query` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `resolvectl query microsoft.com` command. The output should be something similar to the following:
 
 ```
 microsoft.com: 40.112.72.205
