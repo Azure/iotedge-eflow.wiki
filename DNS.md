@@ -1,19 +1,19 @@
 ## Table of Contents
-1. [How can I check the EFLOW VM DNS Servers?](#what-kind-of-support-does-microsoft-provide-for-azure-
-18. [Issue: DNS name resolution failed](#issue-dns-name-resolution-failed)
-18. [Issue: DNS name resolution with MCR](#issue-dns-name-resolution-with-mcr)
+1. [How can I check the EFLOW VM DNS Servers?](#how-can-i-check-the-eflow-vm-dns-servers]
+2. [Issue: DNS name resolution failed](#issue-dns-name-resolution-failed)
+3. [Issue: DNS name resolution with MCR](#issue-dns-name-resolution-with-mcr)
 <br/>
 
 
-### How can I check the EFLOW VM DNS Servers?
+#### How can I check the EFLOW VM DNS Servers?
 To check the DNS servers assigned to the EFLOW VM, from inside the EFLOW VM, use the command: `resolvectl status`
 
 The command's output will show a list of the DNS servers configured for each interface. In particular, it's essential to check the eth0 interface status, which will be the default interface for communication.
 
 Check the IP addresses of the "Current DNS Servers" and "DNS Servers" fields of the list. If there's no IP, or the IP is not a valid DNS server IP address, then the DNS service won't work. 
 
+![Resolvctl](https://github.com/Azure/iotedge-eflow/blob/main/samples/interop-textmsg-consoleapp/Documentation/Images/Resolvctl.png)
  
-
 
 #### Issue: DNS name resolution failed
 If the user EFLOW VM DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address use the following command:
