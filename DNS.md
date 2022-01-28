@@ -5,7 +5,14 @@
 4. [Issue: DNS name resolution failed](#issue-dns-name-resolution-failed)
 5. [Issue: DNS name resolution with MCR](#issue-dns-name-resolution-with-mcr)
 
-<br/>
+***
+
+### :warning: Important
+_By default, the EFLOW Linux virtual machine has no DNS configuration. Deployments using DHCP will try to obtain the DNS configuration propagated by the DHCP server. Please check your DNS configuration to ensure internet connectivity_
+
+***
+
+
 
 #### How can I check the EFLOW VM DNS Servers?
 To check the DNS servers assigned to the EFLOW VM, from inside the EFLOW VM, use the command: `resolvectl status`
