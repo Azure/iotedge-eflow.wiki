@@ -8,16 +8,16 @@
 ***
 
 ### :warning: Important
-_By default, the EFLOW Linux virtual machine has no DNS configuration. Deployments using DHCP will try to obtain the DNS configuration propagated by the DHCP server. Please check your DNS configuration to ensure internet connectivity_
+_By default, the EFLOW Linux virtual machine has no DNS configuration. Deployments using DHCP will try to obtain the DNS configuration propagated by the DHCP server. Please check your DNS configuration to ensure internet connectivity._
 
 ***
 
 
 
-#### How can I check the EFLOW VM DNS Servers?
+#### How can I check the EFLOW VM DNS servers?
 To check the DNS servers assigned to the EFLOW VM, from inside the EFLOW VM, use the command: `resolvectl status`
 
-The command's output will show a list of the DNS servers configured for each interface. In particular, it's important to check the eth0 interface status, which will be the default interface for communication.
+The command's output will show a list of the DNS servers configured for each interface. In particular, it's important to check the _eth0_ interface status, which will be the default interface for the VM communication.
 
 Check the IP addresses of the "_Current DNS Servers_" and "_DNS Servers_" fields of the list. If there's no IP, or the IP is not a valid DNS server IP address, then the DNS service won't work. 
 
@@ -26,7 +26,9 @@ Check the IP addresses of the "_Current DNS Servers_" and "_DNS Servers_" fields
 <br/>
 
 #### How can I check if DNS resolution is working?
-There are multiple ways to check the DNS resolution. First, from inside the EFLOW VM, use the `resolvectl query` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `resolvectl query microsoft.com` command. The output should be something similar to the following:
+There are multiple ways to check the DNS resolution. 
+
+First, from inside the EFLOW VM, use the `resolvectl query` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `resolvectl query microsoft.com` command. The output should be something similar to the following:
 
 ```
 microsoft.com: 40.112.72.205
@@ -39,7 +41,7 @@ microsoft.com: 40.112.72.205
 -- Data is authenticated: no
 ```
 
-Also, you can use the `dig` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `dig microsoft.com` command. The output should be something similar to the following:
+Secondly, you can use the `dig` command to query a specific URL. For example, to check if the name resolution is working for the address _microsoft.com_, use the `dig microsoft.com` command. The output should be something similar to the following:
 
 ```
 ; <<>> DiG 9.16.22 <<>> microsoft.com
@@ -88,12 +90,12 @@ Address: 40.76.4.15
 #### How can I configure the EFLOW VM DNS Servers?
 The EFLOW VM uses the _systemd-resolved_ service to manage the DNS resolution. For more information about this service, check [Systemd-resolved](https://wiki.archlinux.org/title/Systemd-resolved).
 
-To set up a specific DNS Server address, edit the _/etc/systemd/resolved.conf_ and change the following section
+To set up a specific DNS Server address, edit the _/etc/systemd/resolved.conf_ and change the following section with your own DNS Server IP Address
 ```
 [Resolve]
 #DNS=
 ```
-With your own DNS Server IP Address - E.g If your DNS Server IP is 192.168.0.240
+E.g If your DNS Server IP is 192.168.0.240
 ```
 [Resolve]
 DNS=192.168.0.240
@@ -106,14 +108,14 @@ After saving the new configuration, make sure to restart the _systemd-resolved_ 
 <br>
 
 #### Issue: DNS name resolution failed
-If the EFLOW VM DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address from an elevated PowerShell session, use the following command:
+If the EFLOW VM DNS resolution is not working, it may be due to a DNS misconfiguration issue. To set a specific DNS Server IP address from an elevated PowerShell session, use the following command:
 
 `Invoke-EflowVmCommand "echo DNS=<dns-server-ip> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
 
 <br/>
 
 #### Issue: DNS name resolution with specific Microsoft Container Registry
-If you suspect you are hitting this issue, assume you have a suspecting domain name. (E.g., "_westus2.api.cognitive.microsoft.com_"), first,  run the following to make sure the DNS queries are not going through:
+If you suspect you are hitting this issue, assume you have a suspecting domain name (E.g., "_westus2.api.cognitive.microsoft.com_"). First,  run the following PS cmdlet to make sure the DNS queries are not going through:
 
 `Invoke-EflowVmCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"`
 
@@ -127,9 +129,11 @@ Non-authoritative answer:
 
 If you see this "_Non-authoritative answer_" in the response, then you can try setting the DNS Server manually by the following two methods:
 
-*  **Method 1:** Apply the DNS setting globally to the EFLOW VM:
+*  **Method 1:** _Apply the DNS setting globally to the EFLOW VM:_
 
      `Invoke-EflowVmCommand "echo DNS=<DNS-Server-IP-Address> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo 
  systemctl restart docker"`
 
-*  **Method 2:** Apply the DNS setting individually for an IoT Edge Module. For more information, check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
+*  **Method 2:** _Apply the DNS setting individually for an IoT Edge Module:_
+
+     For more information, check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
