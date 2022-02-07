@@ -64,7 +64,7 @@ microsoft.com.          0       IN      A       40.76.4.15
 ;; SERVER: 127.0
 ```
 
-Finally, you can use the `nslookup` command to perform DNS queries and receive: domain names or IP addresses, or any other specific DNS Records. For example, to query the _microsoft.com_ address, use the `nslookup microsoft.com`
+Finally, you can use the `nslookup` command to perform DNS queries and receive domain names, IP addresses, or any other specific DNS Records. For example, to query the _microsoft.com_ address, use the `nslookup microsoft.com`
 
 ```
 Server:         127.0.0.53
@@ -106,14 +106,14 @@ After saving the new configuration, make sure to restart the _systemd-resolved_ 
 <br>
 
 #### Issue: DNS name resolution failed
-If the EFLOW VM DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address, from an elevated PowerShell session, use the following command:
+If the EFLOW VM DNS resolution is not working, it may be a DNS misconfiguration issue. To set a specific DNS Server IP address from an elevated PowerShell session, use the following command:
 
 `Invoke-EflowVmCommand "echo DNS=<dns-server-ip> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo systemctl restart docker"`
 
 <br/>
 
 #### Issue: DNS name resolution with specific Microsoft Container Registry
-If you suspect you are hitting this issue, assume you have a suspecting domain name. (E.g., "_westus2.api.cognitive.microsoft.com_"), first,  run the following to make sure the DNS queries not going through:
+If you suspect you are hitting this issue, assume you have a suspecting domain name. (E.g., "_westus2.api.cognitive.microsoft.com_"), first,  run the following to make sure the DNS queries are not going through:
 
 `Invoke-EflowVmCommand "sudo docker network create my_network && sudo docker run --network my_network --rm tutum/dnsutils nslookup westus2.api.cognitive.microsoft.com"`
 
@@ -132,4 +132,4 @@ If you see this "_Non-authoritative answer_" in the response, then you can try s
      `Invoke-EflowVmCommand "echo DNS=<DNS-Server-IP-Address> | sudo tee /etc/systemd/resolved.conf -a && sudo systemctl restart systemd-resolved && sudo 
  systemctl restart docker"`
 
-*  **Method 2:** Apply the DNS setting individually for an IoT Edge Module. For more information check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
+*  **Method 2:** Apply the DNS setting individually for an IoT Edge Module. For more information, check [Option 2: Set DNS server in IoT Edge deployment per module](https://docs.microsoft.com/en-us/azure/iot-edge/troubleshoot-common-errors?view=iotedge-2020-11)
