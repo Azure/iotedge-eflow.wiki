@@ -1,2 +1,2 @@
 ### :warning: Important
- _EFLOW Continuous Release (CR) version it's scheduled to release in the upcoming days, probably end of the week Monday 7th February. We are finishing internal validation to make sure everything works as expected. For more information, please check [AzEFLOW-Releases](https://aka.ms/AzEFLOW-Releases) and the EFLOW CR [official documentation](https://aka.ms/AzEFLOW-CR)_.
+_EFLOW Continuous Release (CR) version it's scheduled to release in the upcoming days, probably at the end of the Monday 7th February week. We are finishing internal validation to make sure everything works as expected. For more information, please check [AzEFLOW-Releases](https://aka.ms/AzEFLOW-Releases) and the EFLOW CR [official documentation](https://aka.ms/AzEFLOW-CR)._
