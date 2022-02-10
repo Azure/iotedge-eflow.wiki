@@ -47,9 +47,9 @@ EFLOW VM  requires a minimum of 1 GB of free memory for the virtual machine to s
 #### How should I set the size of the EFLOW VM?
 In EFLOW 1.2 we introduced new deployment parameters to make it easier to specify the disk space available to the IoT Edge workloads via the VM's data partition. 
 
-_vmDataSize _is an optional parameter of deploy-eflow, which sets the maximum data partition size of the resulting hard disk, in GB. You can find more information about its usage here. 
+_vmDataSize_ is an optional parameter of deploy-eflow, which sets the maximum data partition size of the resulting hard disk, in GB. You can find more information about its usage here. 
 
-_vmDiskSize _can continue to be used. However, please note that
+_vmDiskSize_ can continue to be used. However, please note that
 * The valid range and defaults have changed due to changes in the system partitions between EFLOW 1.1 ane EFLOW 1.2.  
 * vmDiskSize sets the logical disk size of the VM. It does not represent the physical space the VM will consume.
 * Both parameters cannot be used at the same time as they are mutually exclusive.
