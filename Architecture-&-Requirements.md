@@ -59,8 +59,16 @@ _vmDiskSize_ can continue to be used. However, please note that
 #### What is the disk partition setup?
 EFLOW is made up of 2 main partitions “rootfs”, and “data”. In this format, rootfs is mounted to “/” and data is mounted to “/var”. EFLOW rootfs is read-only and data is readable and writeable. Because we need write access to  /etc, /home, and /root for our expected use cases, write access for these 3 directories is done by overlaying them onto our data partition specifically to the directory  /var/.eflow/overlays. The end result of this is that users can write anything to /etc, /boot, /home, and /var.
 
+For example, in EFLOW 1.1
+
 1. /dev/sda1 -> boot
 2. /dev/sda2 -> rootfsA (read only)
 3. /dev/sda3 -> rootfsb (not mounted at the same time as rootfs A)
-4. /dev/sda4 -> A/B Update (partition for the update to gp so we always have enough space for it)
+4. /dev/sda4 -> A/B Update (partition for the update to go so we always have enough space for it)
 5. /dev/sda5 -> Data (gets migrated between ab updates and is r/w)
+
+Additionally, EFLOW 1.2 introduces an updated partition layout optimized for security and performance.
+![image](https://user-images.githubusercontent.com/7762651/153499893-3cbc08f5-8e3c-4765-9d73-d91dd316a8af.png)
+
+
+
