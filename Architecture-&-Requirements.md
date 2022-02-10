@@ -5,7 +5,8 @@
 4. [Can I run EFLOW inside Azure Stack HCI?](#can-i-run-eflow-inside-azure-stack-hci)
 5. [What is the Linux running inside the EFLOW VM?](#what-is-the-linux-running-inside-the-eflow-vm)
 6. [What is the recommended RAM memory needed?](#what-is-the-recommended-ram-memory-needed)
-7. [What is the disk partition setup?](#what-is-the-disk-partition-setup)
+7. [How should I set the size of the EFLOW VM?]
+8. [What is the disk partition setup?](#what-is-the-disk-partition-setup)
 <br/>
 
 #### What are the core components of Azure IoT Edge for Linux on Windows (EFLOW)?
@@ -42,6 +43,17 @@ The Linux virtual machine is based on Microsoft's first-party CBL-Mariner operat
 	  
 EFLOW VM  requires a minimum of 1 GB of free memory for the virtual machine to start.  If it has less than 1 GB free, then the VM will fail to start since the host can't allocate the requested memory to the VM. Furthermore, it's important to highlight that the amount of RAM that needs to be allocated to the VM is highly dependent on the workload that is being deployed o the VM.
 <br><br>
+
+### How should I set the size of the EFLOW VM?
+In EFLOW 1.2 we introduced new deployment parameters to make it easier to specify the disk space available to the IoT Edge workloads via the VM's data partition. 
+
+vmDataSize is an optional parameter of deploy-eflow, which sets the maximum data partition size of the resulting hard disk, in GB. You can find more information about its usage here. 
+
+vmDiskSize can continue to be used. However, please note that
+* The valid range and defaults have changed due to changes in the system partitions between EFLOW 1.1 ane EFLOW 1.2.  
+* vmDiskSize sets the logical disk size of the VM. It does not represent the physical space the VM will consume.
+* Both parameters cannot be used at the same time as they are mutually exclusive.
+
 
 #### What is the disk partition setup?
 EFLOW is made up of 2 main partitions “rootfs”, and “data”. In this format, rootfs is mounted to “/” and data is mounted to “/var”. EFLOW rootfs is read-only and data is readable and writeable. Because we need write access to  /etc, /home, and /root for our expected use cases, write access for these 3 directories is done by overlaying them onto our data partition specifically to the directory  /var/.eflow/overlays. The end result of this is that users can write anything to /etc, /boot, /home, and /var.
