@@ -67,7 +67,8 @@ For example, in EFLOW 1.1
 4. /dev/sda4 -> A/B Update (partition for the update to go so we always have enough space for it)
 5. /dev/sda5 -> Data (gets migrated between ab updates and is r/w)
 
-Additionally, EFLOW 1.2 introduces an updated partition layout optimized for security and performance.
+
+EFLOW 1.2 introduces an updated partition layout optimized for security and performance.
 ![image](https://user-images.githubusercontent.com/7762651/153499893-3cbc08f5-8e3c-4765-9d73-d91dd316a8af.png)
 
 
