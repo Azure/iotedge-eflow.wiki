@@ -4,7 +4,7 @@
 3. [Where can I find examples of serial passthrough on EFLOW?](where-can-i-find-examples-of-serial-passthrough-on-eflow)
 4. [Issue: The IoT Edge modules couldn’t be installed](#issue-the-iot-edge-modules-couldnt-be-installed)
 5. [Issue: Can't connect container running inside EFLOW VM from the host machine](#issue-cant-connect-container-running-inside-eflow-vm-from-the-host-machine)
-6. [Issue: Vi/Vim/Nano editors not working correctly with the EFLOW VM](#issue-cant-connect-container-running-inside-eflow-vm-from-the-host-machine)
+6. [Issue: Vi/Vim/Nano editors not working correctly with the EFLOW VM](#issue-vivimnano-editors-not-working-correctly-with-the-eflow-vm)
 <br>
 
 #### Can I share files or folders between the Windows host and the EFLOW VM?  
