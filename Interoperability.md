@@ -32,7 +32,7 @@ If the IoT Edge modules cannot be downloaded and installed to the EFLOW VM becau
 
 Two possible problems could be limiting connectivity.  
 - Start by establishing an SSH session to the EFLOW VM and run the command `ifconfig`. Next, check the IP address and the hostname. If the VM has an External vSwitch, it will have its IP address and can be accessed remotely, whereas an Internal vSwitch shares the IP address with the host. 
-The second problem could be related to the VM firewall depending on the ports for which your data fields are published. This may require opening extra ports in the VM using iptables.
+- The second problem could be related to the VM firewall depending on the ports for which your data fields are published. This may require opening extra ports in the VM using iptables.
 <br/><br/>
 
 #### Issue: Vi/Vim/Nano editors not working correctly with the EFLOW VM
