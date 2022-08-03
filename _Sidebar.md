@@ -16,6 +16,3 @@
 
 - [Installation](./Installation)
 - [Interoperability](./Interoperability)
-
-#### Networking
-- [Firewall](./Firewall)
