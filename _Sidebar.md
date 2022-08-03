@@ -18,6 +18,4 @@
 - [Interoperability](./Interoperability)
 
 #### Networking
-
-- [Configuration](./Configuration-&-Issues)
 - [Firewall](./Firewall)
