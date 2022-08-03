@@ -20,5 +20,4 @@
 #### Networking
 
 - [Configuration](./Configuration-&-Issues)
-- [DNS](./DNS)
 - [Firewall](./Firewall)
