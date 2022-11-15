@@ -1,7 +1,5 @@
 ## Table of Contents
 1. [How can I install EFLOW in a Windows host?](#how-i-can-install-eflow-in-a-windows-host)
-2. [Do I need to use the Windows Insider's Program version of Windows Admin Center (WAC)?](#do-i-need-to-use-the-windows-insiders-program-version-of-windows-admin-center)
-3. [Issue: EFLOW WAC Deployment wizard disappeared](#issue-eflow-wac-deployment-wizard-disappeared)
 4. [Issue: Deployment failed because of errors with the EFLOW VM creation](#issue-deployment-failed-because-of-errors-with-the-eflow-vm-creation)
 5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
 6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
@@ -9,22 +7,6 @@
 
 #### How can I install EFLOW in a Windows host?
 Follow the steps in [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-windows-on-windows) to set up a device with IoT Edge for Linux on Windows.
-<br><br>
-
-#### Do I need to use the Windows Insider's Program version of Windows Admin Center?
-
-No, the latest version of WAC has support for Azure IoT Edge for Linux on Windows. You can download the latest version using the [Try Windows Admin Center](https://www.microsoft.com/evalcenter/evaluate-windows-admin-center) page.
-<br/><br>
-
-#### Issue: EFLOW WAC Deployment wizard disappeared
-
-If the wizard disappears, there's no way to bring it up again. The solution is to start the deployment process again. Before reinstalling,  we need to begin by removing EFLOW from the target device by following these steps: 
-1. Open Settings on Windows 10
-2. Select Add or Remove Programs
-3. Select Azure IoT Edge app
-4. Select _Uninstall_
-
- Once the Azure IoT Edge app is correctly removed from the target device, we can start the deployment again.
 <br><br>
 
 #### Issue: Deployment failed because of errors with the EFLOW VM creation
