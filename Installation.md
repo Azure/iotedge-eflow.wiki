@@ -1,9 +1,8 @@
 ## Table of Contents
 1. [How can I install EFLOW in a Windows host?](#how-i-can-install-eflow-in-a-windows-host)
-4. [Issue: Deployment failed because of errors with the EFLOW VM creation](#issue-deployment-failed-because-of-errors-with-the-eflow-vm-creation)
-5. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
-6. [Issue: Old version of Microsoft Edge browser doesn't work with EFLOW solution for WAC](#issue-old-version-of-edge-browser-doesnt-work-with-eflow-solution-for-wac)
-7. [Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid](#issue-certificate-trust-problem-with-deploy-eflow---signature-is-not-valid)
+1. [Issue: Deployment failed because of errors with the EFLOW VM creation](#issue-deployment-failed-because-of-errors-with-the-eflow-vm-creation)
+1. [Issue: Error when checking EFLOW Pre-requisites on a target device](#issue-error-when-checking-eflow-pre-requisites-on-a-target-device)
+1. [Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid](#issue-certificate-trust-problem-with-deploy-eflow---signature-is-not-valid)
 
 #### How can I install EFLOW in a Windows host?
 Follow the steps in [Install and provision Azure IoT Edge for Linux on a Windows device](https://docs.microsoft.com/azure/iot-edge/how-to-install-iot-edge-windows-on-windows) to set up a device with IoT Edge for Linux on Windows.
@@ -29,11 +28,6 @@ Also, check the minimum requirements. It's important to allocate the necessary m
 Generally, this problem is caused by a lack of connection to the Windows host. To verify connectivity, start by trying to establish a connection to the Windows target device using WAC. If a connection can't be established, then try to troubleshoot the target device connectivity. 	  
 <br>
  
-#### Issue: Old version of Edge browser doesn't work with EFLOW solution for WAC
-
-The latest versions of Microsoft Edge (Windows 10, version 1709 or later), Google Chrome, and Microsoft Edge Insider are tested and supported on Windows 10 for WAC. For more information, check out [WAC Docs](https://docs.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview).
-<br><br>
-
 #### Issue: Certificate Trust problem with Deploy-Eflow - Signature is not valid
 1.	Run CertMgr on a machine that has internet connectivity
 2.	Expand Trusted Publisher \ Certificates folder
